@@ -43,11 +43,11 @@
     "evidence": [
       {
         "field": "reason",
-        "quote": "system_information unavailable"
+        "quote": "no licence published"
       }
     ],
     "terms_sha256": null,
-    "at": "2026-11-29T06:31:02.743Z"
+    "at": "2026-11-29T12:28:06.947Z"
   },
   "provenance": [
     "gbfs-systems:CKL"
