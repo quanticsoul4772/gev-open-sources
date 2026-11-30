@@ -37,11 +37,11 @@
     "evidence": [
       {
         "field": "reason",
-        "quote": "confidence below 0.9"
+        "quote": "terms page has no readable text"
       }
     ],
     "terms_sha256": null,
-    "at": "2026-11-29T12:28:06.992Z"
+    "at": "2026-11-30T00:46:31.050Z"
   },
   "provenance": [
     "mobilitydatabase:mdb-2454"
