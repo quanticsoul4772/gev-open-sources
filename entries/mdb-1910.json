@@ -34,11 +34,11 @@
     "evidence": [
       {
         "field": "reason",
-        "quote": "terms page has no readable text"
+        "quote": "terms page unreachable"
       }
     ],
     "terms_sha256": null,
-    "at": "2026-11-30T00:46:31.049Z"
+    "at": "2026-11-30T06:42:50.932Z"
   },
   "provenance": [
     "mobilitydatabase:mdb-1910"
