@@ -34,11 +34,11 @@
     "evidence": [
       {
         "field": "reason",
-        "quote": "HTTP 202"
+        "quote": "confidence below 0.9"
       }
     ],
     "terms_sha256": null,
-    "at": "2026-11-30T18:27:42.281Z"
+    "at": "2026-12-01T01:00:08.640Z"
   },
   "provenance": [
     "transitland-atlas:f-mst~rt"
