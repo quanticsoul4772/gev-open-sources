@@ -4,22 +4,22 @@
   "name": "nextbike Český Brod — Český Brod",
   "provider": "nextbike Český Brod",
   "licence": {
-    "id": "CC0-1.0",
+    "id": null,
     "url": null,
-    "display": true,
-    "commercial": true,
+    "display": false,
+    "commercial": null,
     "attribution": "nextbike Czech Republic, Libusina 526/101, 779 00 Olomouc"
   },
   "licence_decision": {
-    "by": "known-licence",
+    "by": "none",
     "evidence": [
       {
-        "field": "licence",
-        "quote": "CC0-1.0"
+        "field": "reason",
+        "quote": "system_information unavailable"
       }
     ],
     "terms_sha256": null,
-    "at": "2026-11-21T12:25:57.076Z"
+    "at": "2026-12-02T02:33:52.053Z"
   },
   "provenance": [
     "gbfs-systems:nextbike_nd"
