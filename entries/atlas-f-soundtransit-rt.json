@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-soundtransit-rt",
+  "domain": "transit.vehicles",
+  "name": "soundtransit.org",
+  "provider": "soundtransit.org",
+  "coverage": {
+    "bbox": [
+      47.356,
+      -122.3554,
+      47.7752,
+      -122.117
+    ],
+    "countries": [
+      "US"
+    ]
+  },
+  "access": {
+    "url": "https://feeds.soundtransit.org/vehicle_positions.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": "https://www.soundtransit.org/help-contacts/business-information/open-transit-data-otd/transit-data-terms-use",
+    "display": false,
+    "commercial": null,
+    "attribution": "soundtransit.org"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "confidence below 0.9"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-03T07:25:37.585Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-soundtransit~rt"
+  ]
+}
