@@ -1,0 +1,47 @@
+{
+  "id": "mdb-tdg-84280",
+  "domain": "transit.vehicles",
+  "name": "Réseau urbain Fil Bus",
+  "provider": "COMMUNAUTE DE COMMUNES HAUT VAL DE SEVRE",
+  "coverage": {
+    "bbox": [
+      46.403446,
+      -0.223052,
+      46.420761,
+      -0.197238
+    ],
+    "countries": [
+      "FR"
+    ]
+  },
+  "access": {
+    "url": "https://zenbus.net/gtfs/rt/poll.proto?dataset=filbussaintmaixent",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": "etalab-2.0",
+    "url": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0",
+    "display": true,
+    "commercial": true,
+    "attribution": "COMMUNAUTE DE COMMUNES HAUT VAL DE SEVRE"
+  },
+  "licence_decision": {
+    "by": "known-licence",
+    "evidence": [
+      {
+        "field": "licence",
+        "quote": "https://www.data.gouv.fr/pages/legal/licences/etalab-2.0"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-04T07:59:30.345Z"
+  },
+  "provenance": [
+    "mobilitydatabase:tdg-84280",
+    "via:https://www.data.gouv.fr/api/1/datasets/r/f6f6e693-f6ef-403d-aaee-f0479116cf7a"
+  ]
+}

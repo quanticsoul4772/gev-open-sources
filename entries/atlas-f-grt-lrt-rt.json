@@ -15,7 +15,7 @@
     ]
   },
   "access": {
-    "url": "https://webapps.regionofwaterloo.ca/api/grt-routes/api/vehiclepositions/2",
+    "url": "https://maintenance.regionofwaterloo.ca/",
     "redirectHosts": [],
     "unzip": null,
     "headers": {},
@@ -41,6 +41,7 @@
     "at": "2026-11-07T18:22:51.924Z"
   },
   "provenance": [
-    "transitland-atlas:f-grt~lrt~rt"
+    "transitland-atlas:f-grt~lrt~rt",
+    "via:https://webapps.regionofwaterloo.ca/api/grt-routes/api/vehiclepositions/2"
   ]
 }
