@@ -15,7 +15,7 @@
     ]
   },
   "access": {
-    "url": "https://gtfs.bus-tracker.fr/gtfs-rt/tango/vehicle-positions",
+    "url": "https://transport.data.gouv.fr/resources/80732/download",
     "redirectHosts": [],
     "unzip": null,
     "headers": {},
@@ -42,6 +42,7 @@
   },
   "provenance": [
     "mobilitydatabase:tdg-84125",
-    "via:https://www.data.gouv.fr/api/1/datasets/r/78b3c0a0-6e4f-443d-88f1-325e534f67e6"
+    "via:https://www.data.gouv.fr/api/1/datasets/r/78b3c0a0-6e4f-443d-88f1-325e534f67e6",
+    "via:https://gtfs.bus-tracker.fr/gtfs-rt/tango/vehicle-positions"
   ]
 }

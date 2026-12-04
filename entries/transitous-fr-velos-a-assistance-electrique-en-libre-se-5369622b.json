@@ -1,0 +1,60 @@
+{
+  "id": "transitous-fr-velos-a-assistance-electrique-en-libre-se-5369622b",
+  "domain": "sharedmobility.vehicles",
+  "name": "velos-a-assistance-electrique-en-libre-service-communaute-de-communes-des-7-vallees",
+  "provider": "velos-a-assistance-electrique-en-libre-service-communaute-de-communes-des-7-vallees",
+  "licence": {
+    "id": "CC0-1.0",
+    "url": null,
+    "display": true,
+    "commercial": true,
+    "attribution": "velos-a-assistance-electrique-en-libre-service-communaute-de-communes-des-7-vallees"
+  },
+  "licence_decision": {
+    "by": "gbfs-v3-default",
+    "evidence": [
+      {
+        "field": "version",
+        "quote": "GBFS 3.0: no license_id/license_url, default CC0-1.0"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-04T20:54:41.753Z"
+  },
+  "provenance": [
+    "transitous:fr/velos-a-assistance-electrique-en-libre-service-communaute-de-communes-des-7-vallees"
+  ],
+  "coverage": {
+    "bbox": [
+      50.3581,
+      1.8951,
+      50.423,
+      2.1023
+    ],
+    "countries": [
+      "FR"
+    ]
+  },
+  "access": {
+    "url": "https://api.gbfs.v3.0.ecovelo.mobi/7vallees/vehicle_status.json",
+    "related": {
+      "vehicle_types": "https://api.gbfs.v3.0.ecovelo.mobi/vehicle_types.json",
+      "system_information": "https://api.gbfs.v3.0.ecovelo.mobi/7vallees/system_information.json",
+      "gbfs": "https://www.data.gouv.fr/api/1/datasets/r/badf4e9c-2a52-4890-ae5d-ce27ff739dbb"
+    },
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 60
+  },
+  "format": "gbfs.vehicle-status",
+  "gbfs": {
+    "system_id": null,
+    "version": "3.0",
+    "form_factors": [
+      "bicycle",
+      "scooter_standing"
+    ],
+    "catalogue_licence": "https://transport.data.gouv.fr/datasets/velos-a-assistance-electrique-en-libre-service-communaute-de-communes-des-7-vallees"
+  }
+}
