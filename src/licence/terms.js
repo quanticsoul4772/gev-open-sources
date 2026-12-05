@@ -9,7 +9,10 @@
  *  - confidence ≥ MIN_CONFIDENCE (0.9).
  * Anything else → not accepted (the entry stays referral-only).
  */
-import Anthropic from '@anthropic-ai/sdk';
+import { spawn } from 'node:child_process';
+import { mkdirSync, mkdtempSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 
 export const MODEL = 'claude-opus-5-5';
 /** Bump when the prompt or schema changes: cached classifications are redone. */
@@ -276,20 +279,200 @@ Terms text:
 ${text.slice(0, MAX_TEXT_CHARS)}
 """`;
 
-/** One classification run. */
-export async function classifyTerms(client, entry, text) {
-  const response = await client.messages.create({
-    model: MODEL,
-    max_tokens: 8000,
-    output_config: { effort: 'high', format: { type: 'json_schema', schema: TERMS_SCHEMA } },
-    messages: [{ role: 'user', content: PROMPT(entry, text) }],
-  });
-  if (response.stop_reason === 'refusal' || response.stop_reason === 'max_tokens')
-    throw new Error(`classification stopped: ${response.stop_reason}`);
-  const block = response.content.find((c) => c.type === 'text');
-  return JSON.parse(block.text);
+/** Replaces Claude Code's default system prompt: no agent instructions, JSON only. */
+const SYSTEM_PROMPT = 'You classify licence terms. Reply only with the requested JSON.';
+
+/**
+ * One classification run, through the Claude Code CLI on the Claude
+ * subscription. Tools are off: the terms text is untrusted web content.
+ */
+export async function classifyTerms(client, entry, text, { signal } = {}) {
+  const args = [
+    '-p',
+    '--model', MODEL,
+    '--effort', 'high',
+    '--output-format', 'json',
+    '--json-schema', JSON.stringify(TERMS_SCHEMA),
+    '--system-prompt', SYSTEM_PROMPT,
+    '--strict-mcp-config',
+    '--no-session-persistence',
+    '--tools', '',
+  ];
+  const out = await client.run(args, PROMPT(entry, text), { signal });
+  let result;
+  try {
+    result = JSON.parse(out);
+  } catch {
+    // No output text in the message: reasons end up in published state.
+    throw new Error('claude returned non-JSON output');
+  }
+  if (result.is_error || !result.structured_output)
+    throw new Error(`classification failed: ${result.subtype || 'no structured output'}`);
+  return result.structured_output;
 }
 
-export function createClient() {
-  return process.env.ANTHROPIC_API_KEY ? new Anthropic() : null;
+/**
+ * The only variables the CLI gets: no API key or other auth override reaches
+ * it. PATHEXT, ComSpec and the AppData folders exist only on Windows.
+ */
+const CLI_ENV = [
+  'PATH', 'HOME', 'USERPROFILE', 'SystemRoot', 'TMPDIR', 'TEMP', 'TMP',
+  'PATHEXT', 'ComSpec', 'APPDATA', 'LOCALAPPDATA',
+  'CLAUDE_CODE_OAUTH_TOKEN', 'DISABLE_AUTOUPDATER',
+];
+
+/** Characters cmd.exe acts on even inside quotes: such an argument is refused. */
+const CMD_META = /[%!^&|<>()\r\n]/;
+
+/**
+ * One argument quoted for a command line that cmd.exe passes to a program
+ * (an npm-installed claude.cmd): Windows-style quoting, metacharacters refused.
+ */
+export function windowsArg(arg) {
+  const s = String(arg);
+  if (CMD_META.test(s)) throw new Error(`argument not safe for cmd.exe: ${s.slice(0, 40)}`);
+  return `"${s.replace(/(\\*)"/g, '$1$1\\"').replace(/(\\+)$/, '$1$1')}"`;
+}
+
+/**
+ * Kill a CLI run and everything it started: on Windows the taskkill tree
+ * (it runs under cmd.exe), elsewhere its process group (it is spawned
+ * detached), so a CLI the launcher started can't keep running.
+ */
+function killTree(child) {
+  if (process.platform === 'win32') {
+    const taskkill = spawn('taskkill', ['/pid', String(child.pid), '/T', '/F'], { stdio: 'ignore' });
+    taskkill.on('error', () => child.kill());
+  } else {
+    try {
+      process.kill(-child.pid, 'SIGKILL');
+    } catch {
+      child.kill('SIGKILL');
+    }
+  }
+}
+
+/** Remove a run's temporary folder; a leftover folder is harmless, a throw here is not. */
+const removeTempDir = (dir) => rmSync(dir, { recursive: true, force: true });
+
+/** How long to wait for the output to finish after the process has exited. */
+const EXIT_GRACE_MS = 1000;
+
+/** Most a single classification may take before it is killed and retried next run. */
+export const CLI_TIMEOUT_MS = 5 * 60_000;
+
+/** The reason in a failed run's JSON output; raw stderr is never kept (it ends up in published state). */
+function failureReason(out) {
+  try {
+    const r = JSON.parse(out);
+    return [r.subtype, typeof r.result === 'string' ? r.result.slice(0, 100) : null].filter(Boolean).join(': ');
+  } catch {
+    return 'no JSON output';
+  }
+}
+
+/**
+ * A Claude Code runner on the Claude subscription (CLAUDE_CODE_OAUTH_TOKEN,
+ * from `claude setup-token`), or null without one. The CLI gets only
+ * CLI_ENV, so the API key is never used, and runs in an empty folder, so no
+ * repository settings or hooks load. `command`/`prefix` exist for tests.
+ */
+export function createClient({
+  command = 'claude',
+  prefix = [],
+  timeoutMs = CLI_TIMEOUT_MS,
+  removeDir = removeTempDir,
+  killer = killTree,
+} = {}) {
+  if (!process.env.CLAUDE_CODE_OAUTH_TOKEN) return null;
+  const env = Object.fromEntries(CLI_ENV.filter((k) => process.env[k] !== undefined).map((k) => [k, process.env[k]]));
+  return {
+    run: (args, input, { signal } = {}) =>
+      new Promise((resolve, reject) => {
+        // Its own folder for each run: an empty working folder (no repository
+        // settings or hooks) and an empty settings folder (no home-folder
+        // settings, which could name an API key; no file shared between runs).
+        const base = mkdtempSync(join(tmpdir(), 'gev-claude-'));
+        const cwd = join(base, 'work');
+        const configDir = join(base, 'config');
+        mkdirSync(cwd);
+        mkdirSync(configDir);
+        const runEnv = { ...env, CLAUDE_CONFIG_DIR: configDir };
+        const argv = [command, ...prefix, ...args];
+        let child;
+        try {
+          child =
+            process.platform === 'win32'
+              ? spawn(argv.map(windowsArg).join(' '), [], { env: runEnv, cwd, shell: true, stdio: ['pipe', 'pipe', 'pipe'] })
+              : spawn(command, argv.slice(1), { env: runEnv, cwd, detached: true, stdio: ['pipe', 'pipe', 'pipe'] });
+        } catch (e) {
+          try {
+            removeDir(base);
+          } catch {
+            // A leftover temporary folder is harmless.
+          }
+          reject(new Error(`claude failed to start: ${e.code || e.message}`));
+          return;
+        }
+        let out = '';
+        let err = '';
+        let stopped = null; // 'timeout' | 'cancelled'
+        let exitCode;
+        let outputEnded = false;
+        let settled = false;
+        const finish = (error) => {
+          if (settled) return;
+          settled = true;
+          clearTimeout(timer);
+          signal?.removeEventListener('abort', cancel);
+          try {
+            removeDir(base);
+          } catch {
+            // On Windows a leftover process can still hold the folder; leaving it is harmless.
+          }
+          if (error) {
+            // Stderr goes to the run log only, never into the returned reason.
+            const line = err.trim().split('\n')[0];
+            if (line) console.error(`licence: claude stderr: ${line.slice(0, 200)}`);
+            reject(error);
+          } else resolve(out);
+        };
+        const stop = (why) => {
+          stopped = why;
+          try {
+            killer(child);
+          } catch {
+            child.kill('SIGKILL');
+          }
+        };
+        const cancel = () => stop('cancelled');
+        const timer = setTimeout(() => stop('timeout'), timeoutMs);
+        if (signal?.aborted) cancel();
+        else signal?.addEventListener('abort', cancel);
+        const settle = () => {
+          if (stopped === 'timeout') finish(new Error(`claude timed out after ${timeoutMs} ms`));
+          else if (stopped === 'cancelled') finish(new Error('claude run cancelled'));
+          else if (exitCode !== 0) finish(new Error(`claude exited ${exitCode}: ${failureReason(out)}`));
+          else finish(null);
+        };
+        child.stdout.setEncoding('utf8');
+        child.stderr.setEncoding('utf8');
+        child.stdout.on('data', (d) => (out += d));
+        child.stderr.on('data', (d) => (err.length < 2000 ? (err += d) : null));
+        child.stdout.on('end', () => {
+          outputEnded = true;
+          if (exitCode !== undefined) settle();
+        });
+        // An early exit (expired token, missing CLI) breaks the pipe: the exit code reports it.
+        child.stdin.on('error', () => {});
+        child.on('error', (e) => finish(new Error(`claude failed to start: ${e.code || e.message}`)));
+        // Settle on exit, not when the pipes close: a leftover child could hold them open.
+        child.on('exit', (code) => {
+          exitCode = code;
+          if (outputEnded) settle();
+          else setTimeout(settle, EXIT_GRACE_MS);
+        });
+        child.stdin.end(input);
+      }),
+  };
 }

@@ -299,7 +299,7 @@ export async function decideLicences({ fetchImpl, client = createClient(), now =
     const hash = sha256(page.text);
     const signature = sentenceSignature(page.text);
     if (cache[url] && !needsReclassification(cache[url], signature, Date.now())) return cache[url];
-    if (!client) return cache[url] || { accepted: false, reason: 'no ANTHROPIC_API_KEY', hash };
+    if (!client) return cache[url] || { accepted: false, reason: 'no CLAUDE_CODE_OAUTH_TOKEN', hash };
     if (classified >= MAX_CLASSIFICATIONS_PER_RUN) {
       deferred += 1;
       return cache[url] || { accepted: false, reason: 'awaiting classification', hash };
@@ -307,7 +307,14 @@ export async function decideLicences({ fetchImpl, client = createClient(), now =
     classified += 1;
     const sample = [...entries.values()].find((e) => e.licence.url === url) || { name: url, provider: hostOfUrl(url), access: { url }, licence: { url } };
     try {
-      const [a, b] = await Promise.all([classifyTerms(client, sample, page.text), classifyTerms(client, sample, page.text)]);
+      // If one run fails, cancel the other instead of letting it run to its timeout.
+      const controller = new AbortController();
+      const run = () =>
+        classifyTerms(client, sample, page.text, { signal: controller.signal }).catch((error) => {
+          controller.abort();
+          throw error;
+        });
+      const [a, b] = await Promise.all([run(), run()]);
       cache[url] = {
         hash,
         signature,

@@ -18,7 +18,6 @@
     "cycle": "node src/harvest/index.js && node src/licence/index.js && node src/probe.js && node src/build.js"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.133.0",
     "pbf": "^5.1.2"
   },
   "devDependencies": {

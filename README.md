@@ -61,8 +61,10 @@ Schema: [`schema/entry.schema.json`](schema/entry.schema.json).
 
 ## Run it
 
-Requires Node 22 or later (CI runs 24). Without `ANTHROPIC_API_KEY`, the
-licence job still fetches operator terms pages but has Claude read none: feeds
+Requires Node 22 or later (CI runs 24). The licence job reads terms pages with
+the Claude Code CLI on a Claude subscription, never an API key: install
+`@anthropic-ai/claude-code` and set `CLAUDE_CODE_OAUTH_TOKEN` (from
+`claude setup-token`). Without the token, the licence job still fetches operator terms pages but has Claude read none: feeds
 that need one keep the result cached from an earlier run, or stay
 referral-only.
 
@@ -77,7 +79,8 @@ node src/validate-dist.js entries dist  # gate: every entry valid against the sc
 To run your own copy on GitHub:
 
 - set Pages to deploy from GitHub Actions;
-- add `ANTHROPIC_API_KEY` as a repository secret (optional, see above);
+- add `CLAUDE_CODE_OAUTH_TOKEN` (from `claude setup-token`) as a repository
+  secret (optional, see above);
 - optionally require the `test` status check on `main` with a ruleset, as
   this repository does: the directory run tests its own commit, marks it
   `test: success` and then pushes it to `main`.
