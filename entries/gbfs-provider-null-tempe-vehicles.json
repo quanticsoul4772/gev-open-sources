@@ -1,0 +1,59 @@
+{
+  "id": "gbfs-provider-null-tempe-vehicles",
+  "domain": "sharedmobility.vehicles",
+  "name": "Spin Tempe — Tempe, AZ",
+  "provider": "Spin Tempe",
+  "licence": {
+    "id": null,
+    "url": "https://www.bird.co/wp-content/uploads/2019/03/GBFS-Data-License-Agreement-2018-09-25.pdf",
+    "display": false,
+    "commercial": null,
+    "attribution": "Spin Tempe"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "terms page unreachable"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-05T20:33:03.073Z"
+  },
+  "provenance": [
+    "gbfs-systems:provider-null-tempe"
+  ],
+  "coverage": {
+    "bbox": [
+      33.4291,
+      -112.1156,
+      33.4691,
+      -112.0756
+    ],
+    "countries": [
+      "US"
+    ]
+  },
+  "access": {
+    "url": "https://gbfs.spin.pm/api/gbfs/v2_3/tempe/free_bike_status",
+    "related": {
+      "vehicle_types": "https://gbfs.spin.pm/api/gbfs/v2_3/tempe/vehicle_types",
+      "system_information": "https://gbfs.spin.pm/api/gbfs/v2_3/tempe/system_information",
+      "gbfs": "https://mds.bird.co/gbfs/v2/public/provider/spin/tempe/gbfs.json"
+    },
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 60
+  },
+  "format": "gbfs.vehicle-status",
+  "gbfs": {
+    "system_id": "provider-null-tempe",
+    "version": "2.3",
+    "form_factors": [
+      "bicycle",
+      "scooter_standing"
+    ]
+  }
+}

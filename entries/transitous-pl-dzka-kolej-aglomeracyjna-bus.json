@@ -23,22 +23,22 @@
   },
   "format": "gtfs-rt.vehicle-positions",
   "licence": {
-    "id": null,
+    "id": "MIT",
     "url": "https://spdx.org/licenses/MIT",
-    "display": false,
-    "commercial": null,
+    "display": true,
+    "commercial": true,
     "attribution": "Łódzka-Kolej-Aglomeracyjna-bus"
   },
   "licence_decision": {
-    "by": "none",
+    "by": "known-licence",
     "evidence": [
       {
-        "field": "reason",
-        "quote": "confidence below 0.9"
+        "field": "licence",
+        "quote": "https://spdx.org/licenses/MIT"
       }
     ],
     "terms_sha256": null,
-    "at": "2026-11-14T06:28:55.730Z"
+    "at": "2026-12-05T20:33:03.115Z"
   },
   "provenance": [
     "transitous:pl/Łódzka-Kolej-Aglomeracyjna-bus",
