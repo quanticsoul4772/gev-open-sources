@@ -323,5 +323,11 @@
     "display": true,
     "commercial": true,
     "attribution": true
+  },
+  "spdx:mit": {
+    "id": "MIT",
+    "display": true,
+    "commercial": true,
+    "attribution": true
   }
 }
