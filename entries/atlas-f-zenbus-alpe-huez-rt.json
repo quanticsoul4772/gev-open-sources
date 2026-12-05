@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-zenbus-alpe-huez-rt",
+  "domain": "transit.vehicles",
+  "name": "Navettes l'Alpe d'Huez",
+  "provider": "Navettes l'Alpe d'Huez",
+  "coverage": {
+    "bbox": [
+      45.0613,
+      6.0395,
+      45.1013,
+      6.0795
+    ],
+    "countries": [
+      "FR"
+    ]
+  },
+  "access": {
+    "url": "https://zenbus.net/gtfs/rt/poll.proto?file=vp&dataset=alpe-huez",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": "ODbL-1.0",
+    "url": "https://spdx.org/licenses/ODbL-1.0",
+    "display": true,
+    "commercial": true,
+    "attribution": "Navettes l'Alpe d'Huez"
+  },
+  "licence_decision": {
+    "by": "known-licence",
+    "evidence": [
+      {
+        "field": "licence",
+        "quote": "https://spdx.org/licenses/ODbL-1.0"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-05T07:49:40.189Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-zenbus~alpe~huez~rt"
+  ]
+}

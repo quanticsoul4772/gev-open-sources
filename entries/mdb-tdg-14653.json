@@ -1,0 +1,47 @@
+{
+  "id": "mdb-tdg-14653",
+  "domain": "transit.vehicles",
+  "name": "Navettes Bagnères-de-Bigorre - La Mongie",
+  "provider": "Zenbus",
+  "coverage": {
+    "bbox": [
+      42.8899,
+      0.1597,
+      42.9299,
+      0.1997
+    ],
+    "countries": [
+      "FR"
+    ]
+  },
+  "access": {
+    "url": "https://zenbus.net/gtfs/rt/poll.proto?dataset=bigorre-mongie",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": "ODbL-1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1.0/",
+    "display": true,
+    "commercial": true,
+    "attribution": "Zenbus"
+  },
+  "licence_decision": {
+    "by": "known-licence",
+    "evidence": [
+      {
+        "field": "licence",
+        "quote": "https://opendatacommons.org/licenses/odbl/1.0/"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-05T07:49:40.198Z"
+  },
+  "provenance": [
+    "mobilitydatabase:tdg-14653",
+    "via:https://www.data.gouv.fr/api/1/datasets/r/13e21700-b412-4a2b-9701-93218dbb77ec"
+  ]
+}

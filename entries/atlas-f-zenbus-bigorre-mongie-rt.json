@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-zenbus-bigorre-mongie-rt",
+  "domain": "transit.vehicles",
+  "name": "Skibus",
+  "provider": "Skibus",
+  "coverage": {
+    "bbox": [
+      42.8899,
+      0.1597,
+      42.9299,
+      0.1997
+    ],
+    "countries": [
+      "FR"
+    ]
+  },
+  "access": {
+    "url": "https://zenbus.net/gtfs/rt/poll.proto?file=vp&dataset=bigorre-mongie",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": "ODbL-1.0",
+    "url": "https://spdx.org/licenses/ODbL-1.0",
+    "display": true,
+    "commercial": true,
+    "attribution": "Skibus"
+  },
+  "licence_decision": {
+    "by": "known-licence",
+    "evidence": [
+      {
+        "field": "licence",
+        "quote": "https://spdx.org/licenses/ODbL-1.0"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-05T07:49:40.190Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-zenbus~bigorre~mongie~rt"
+  ]
+}

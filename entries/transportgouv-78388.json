@@ -1,0 +1,46 @@
+{
+  "id": "transportgouv-78388",
+  "domain": "transit.vehicles",
+  "name": "Navettes hivernales de l'Alpe d'Huez",
+  "provider": "Zenbus",
+  "coverage": {
+    "bbox": [
+      45.0613,
+      6.0395,
+      45.1013,
+      6.0795
+    ],
+    "countries": [
+      "FR"
+    ]
+  },
+  "access": {
+    "url": "https://zenbus.net/gtfs/rt/poll.proto?dataset=alpe-huez",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": "ODbL-1.0",
+    "url": "https://spdx.org/licenses/ODbL-1.0",
+    "display": true,
+    "commercial": true,
+    "attribution": "Zenbus"
+  },
+  "licence_decision": {
+    "by": "known-licence",
+    "evidence": [
+      {
+        "field": "licence",
+        "quote": "https://spdx.org/licenses/ODbL-1.0"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-05T07:49:40.205Z"
+  },
+  "provenance": [
+    "transport.data.gouv.fr:61fd29da29ea95c7bc0e1211/78388"
+  ]
+}
