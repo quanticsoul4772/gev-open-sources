@@ -49,8 +49,9 @@ const fakeFetch = (routes) => async (url) => {
 test('catalogue licence: known SPDX id wins, else the catalogue URL', () => {
   assert.equal(catalogueLicenceUrl('ODbL-1.0', 'https://x.example/dataset'), 'https://spdx.org/licenses/ODbL-1.0');
   assert.ok(knownLicence(catalogueLicenceUrl('etalab-2.0', null)));
-  assert.equal(catalogueLicenceUrl('MIT', 'https://x.example/terms'), 'https://x.example/terms');
-  assert.equal(catalogueLicenceUrl('MIT', null), 'https://spdx.org/licenses/MIT');
+  assert.equal(catalogueLicenceUrl('GPL-3.0-only', 'https://x.example/terms'), 'https://x.example/terms');
+  assert.equal(catalogueLicenceUrl('GPL-3.0-only', null), 'https://spdx.org/licenses/GPL-3.0-only');
+  assert.equal(catalogueLicenceUrl('MIT', 'https://x.example/terms'), 'https://spdx.org/licenses/MIT');
   assert.equal(catalogueLicenceUrl(null, null), null);
 });
 

@@ -32,6 +32,16 @@ test('known licences: permissions', () => {
   assert.equal(knownLicence(null), null);
 });
 
+test('known licences: MIT by SPDX URL or id', () => {
+  for (const value of ['https://spdx.org/licenses/MIT', 'https://spdx.org/licenses/MIT.html', 'MIT', 'mit', ' MIT ']) {
+    assert.deepEqual(
+      { ...knownLicence(value), key: undefined },
+      { key: undefined, id: 'MIT', display: true, commercial: true, attribution: true },
+      value,
+    );
+  }
+});
+
 const TEXT = htmlToText(`<html><script>var x=1;</script><body><h1>Open data terms</h1>
 <p>You may use, copy and display the real-time data in your application.</p>
 <p>You must credit the Agency as the source of the data.</p>
@@ -199,4 +209,20 @@ test('GBFS: an operator-declared licence decides a system that publishes none (V
   // Only the declared system: another feed on the same host stays undecided.
   const other = { ...paris, access: { ...paris.access, related: { ...paris.access.related, gbfs: 'https://velib-metropole-opendata.smovengo.cloud/opendata/Other/gbfs.json' } } };
   assert.equal((await gbfsDecision(other, info)).decided.licence.display, false);
+});
+
+test('GBFS: a catalogue-declared MIT licence decides a system that publishes none', async () => {
+  const fs = await import('node:fs');
+  const { gbfsDecision } = await import('../src/licence/index.js');
+  const paris = JSON.parse(fs.readFileSync(new URL('../entries/gbfs-paris.json', import.meta.url), 'utf8'));
+  const entry = {
+    ...paris,
+    access: { ...paris.access, related: { ...paris.access.related, gbfs: 'https://x.example/gbfs.json' } },
+    gbfs: { ...paris.gbfs, version: '3.0', catalogue_licence: 'https://spdx.org/licenses/MIT' },
+  };
+  const info = async () => new Response(JSON.stringify({ data: { system_id: 'x', name: 'X' } }));
+  const { decided } = await gbfsDecision(entry, info);
+  assert.equal(decided.licence.id, 'MIT');
+  assert.equal(decided.licence.display, true);
+  assert.equal(decided.licence_decision.by, 'known-licence');
 });
