@@ -1,0 +1,46 @@
+{
+  "id": "transportgouv-84337",
+  "domain": "transit.vehicles",
+  "name": "Réseau Mobilifées",
+  "provider": "Roche aux Fées Communauté",
+  "coverage": {
+    "bbox": [
+      47.9317,
+      -1.5291,
+      47.9717,
+      -1.4891
+    ],
+    "countries": [
+      "FR"
+    ]
+  },
+  "access": {
+    "url": "https://api.pysae.com/api/v4/groups/rgo-roche-aux-fees/gtfs-rt",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": "etalab-2.0",
+    "url": "https://spdx.org/licenses/etalab-2.0",
+    "display": true,
+    "commercial": true,
+    "attribution": "Roche aux Fées Communauté"
+  },
+  "licence_decision": {
+    "by": "known-licence",
+    "evidence": [
+      {
+        "field": "licence",
+        "quote": "https://spdx.org/licenses/etalab-2.0"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-07T08:16:35.762Z"
+  },
+  "provenance": [
+    "transport.data.gouv.fr:6b0ecf8d4446960a7a1a94af/84337"
+  ]
+}
