@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-hctd-tx-us-rt",
+  "domain": "transit.vehicles",
+  "name": "Hill Country Transit District",
+  "provider": "Hill Country Transit District",
+  "coverage": {
+    "bbox": [
+      31.0554,
+      -97.8799,
+      31.1408,
+      -97.5827
+    ],
+    "countries": [
+      "US"
+    ]
+  },
+  "access": {
+    "url": "https://api.us.sparelabs.com/v1/fixedRoute/public/a376fec9-97da-4d25-aa03-f0fbc665e4fa/gtfs-rt/vehicle-positions.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "Hill Country Transit District"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-08T18:30:49.406Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-hctd~tx~us~rt"
+  ]
+}
