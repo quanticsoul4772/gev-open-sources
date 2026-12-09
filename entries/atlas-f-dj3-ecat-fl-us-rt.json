@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-dj3-ecat-fl-us-rt",
+  "domain": "transit.vehicles",
+  "name": "Escambia County Area Transit",
+  "provider": "Escambia County Area Transit",
+  "coverage": {
+    "bbox": [
+      30.4007,
+      -87.26,
+      30.4642,
+      -87.2152
+    ],
+    "countries": [
+      "US"
+    ]
+  },
+  "access": {
+    "url": "https://passio3.com/ecat/passioTransit/gtfs/realtime/vehiclePositions",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "Escambia County Area Transit"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-09T11:26:20.513Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-dj3-ecat~fl~us~rt"
+  ]
+}
