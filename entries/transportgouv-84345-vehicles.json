@@ -1,0 +1,59 @@
+{
+  "id": "transportgouv-84345-vehicles",
+  "domain": "sharedmobility.vehicles",
+  "name": "VLS Vélo Modalis Grand Cognac Agglomération",
+  "provider": "Nouvelle-Aquitaine Mobilités",
+  "licence": {
+    "id": "ODbL-1.0",
+    "url": "https://spdx.org/licenses/ODbL-1.0.html",
+    "display": true,
+    "commercial": true,
+    "attribution": "fifteen"
+  },
+  "licence_decision": {
+    "by": "known-licence",
+    "evidence": [
+      {
+        "field": "licence",
+        "quote": "https://spdx.org/licenses/ODbL-1.0.html"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-10T22:47:18.987Z"
+  },
+  "provenance": [
+    "transport.data.gouv.fr:6a2758945e14becc716c5ed1/84345"
+  ],
+  "coverage": {
+    "bbox": [
+      45.5984,
+      -0.3511,
+      45.7119,
+      -0.0436
+    ],
+    "countries": [
+      "FR"
+    ]
+  },
+  "access": {
+    "url": "https://api.okina.fr/gateway/nam/gbfs/gbfs/v2/velo-modalis/free_bike_status",
+    "related": {
+      "vehicle_types": "https://api.okina.fr/gateway/nam/gbfs/gbfs/v2/velo-modalis/vehicle_types",
+      "system_information": "https://api.okina.fr/gateway/nam/gbfs/gbfs/v2/velo-modalis/system_information",
+      "gbfs": "https://api.okina.fr/gateway/nam/gbfs/gbfs/v2/velo-modalis/gbfs"
+    },
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 60
+  },
+  "format": "gbfs.vehicle-status",
+  "gbfs": {
+    "system_id": null,
+    "version": "2.3",
+    "form_factors": [
+      "bicycle"
+    ],
+    "catalogue_licence": "https://spdx.org/licenses/ODbL-1.0"
+  }
+}

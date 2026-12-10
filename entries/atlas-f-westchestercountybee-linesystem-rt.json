@@ -34,11 +34,11 @@
     "evidence": [
       {
         "field": "reason",
-        "quote": "confidence below 0.9"
+        "quote": "terms page unreachable"
       }
     ],
     "terms_sha256": null,
-    "at": "2026-10-20T18:35:02.948Z"
+    "at": "2026-12-10T22:47:18.999Z"
   },
   "provenance": [
     "transitland-atlas:f-westchestercountybee~linesystem~rt"
