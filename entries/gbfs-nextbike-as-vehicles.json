@@ -1,0 +1,58 @@
+{
+  "id": "gbfs-nextbike-as-vehicles",
+  "domain": "sharedmobility.vehicles",
+  "name": "Arriva Bike — Nitra",
+  "provider": "Arriva Bike",
+  "licence": {
+    "id": "CC0-1.0",
+    "url": null,
+    "display": true,
+    "commercial": true,
+    "attribution": "nextbike Czech Republic, Libusina 526/101, 779 00 Olomouc"
+  },
+  "licence_decision": {
+    "by": "known-licence",
+    "evidence": [
+      {
+        "field": "licence",
+        "quote": "CC0-1.0"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-11T15:09:52.100Z"
+  },
+  "provenance": [
+    "gbfs-systems:nextbike_as"
+  ],
+  "coverage": {
+    "bbox": [
+      48.1979,
+      17.3841,
+      48.2432,
+      17.4383
+    ],
+    "countries": [
+      "SK"
+    ]
+  },
+  "access": {
+    "url": "https://gbfs.nextbike.net/maps/gbfs/v2/nextbike_as/en/free_bike_status.json",
+    "related": {
+      "vehicle_types": "https://gbfs.nextbike.net/maps/gbfs/v2/nextbike_as/en/vehicle_types.json",
+      "system_information": "https://gbfs.nextbike.net/maps/gbfs/v2/nextbike_as/en/system_information.json",
+      "gbfs": "https://gbfs.nextbike.net/maps/gbfs/v2/nextbike_as/gbfs.json"
+    },
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 60
+  },
+  "format": "gbfs.vehicle-status",
+  "gbfs": {
+    "system_id": "nextbike_as",
+    "version": "2.3",
+    "form_factors": [
+      "bicycle"
+    ]
+  }
+}

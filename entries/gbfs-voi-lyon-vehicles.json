@@ -15,11 +15,11 @@
     "evidence": [
       {
         "field": "reason",
-        "quote": "system_information unavailable"
+        "quote": "no licence published"
       }
     ],
     "terms_sha256": null,
-    "at": "2026-12-04T20:54:41.749Z"
+    "at": "2026-12-11T15:09:52.121Z"
   },
   "provenance": [
     "gbfs-systems:voi_Lyon"

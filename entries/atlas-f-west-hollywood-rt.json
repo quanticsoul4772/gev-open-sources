@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-west-hollywood-rt",
+  "domain": "transit.vehicles",
+  "name": "City of West Hollywood",
+  "provider": "City of West Hollywood",
+  "coverage": {
+    "bbox": [
+      34.0051,
+      -118.4036,
+      34.1079,
+      -118.324
+    ],
+    "countries": [
+      "US"
+    ]
+  },
+  "access": {
+    "url": "https://cityofwesthollywood.tripshot.com/v1/gtfs/realtime/vehiclePosition/CA558DDC-D7F2-4B48-9CAC-DEEA1134F820",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "City of West Hollywood"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-11T15:09:52.138Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-west~hollywood~rt"
+  ]
+}
