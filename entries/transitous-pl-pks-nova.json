@@ -1,0 +1,46 @@
+{
+  "id": "transitous-pl-pks-nova",
+  "domain": "transit.vehicles",
+  "name": "PKS-Nova",
+  "provider": "PKS-Nova",
+  "coverage": {
+    "bbox": [
+      53.1108,
+      23.1135,
+      53.151,
+      23.1536
+    ],
+    "countries": [
+      "PL"
+    ]
+  },
+  "access": {
+    "url": "https://czyprzyjedzie.eu/api/open-data/getGTFSRealtime/pksnova/pksnova",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": "MIT",
+    "url": "https://spdx.org/licenses/MIT",
+    "display": true,
+    "commercial": true,
+    "attribution": "PKS-Nova"
+  },
+  "licence_decision": {
+    "by": "known-licence",
+    "evidence": [
+      {
+        "field": "licence",
+        "quote": "https://spdx.org/licenses/MIT"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-13T21:41:37.236Z"
+  },
+  "provenance": [
+    "transitous:pl/PKS-Nova"
+  ]
+}
