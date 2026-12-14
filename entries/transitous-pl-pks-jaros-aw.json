@@ -1,0 +1,46 @@
+{
+  "id": "transitous-pl-pks-jaros-aw",
+  "domain": "transit.vehicles",
+  "name": "PKS-Jarosław",
+  "provider": "PKS-Jarosław",
+  "coverage": {
+    "bbox": [
+      49.1907,
+      22.3051,
+      50.2684,
+      23.3696
+    ],
+    "countries": [
+      "PL"
+    ]
+  },
+  "access": {
+    "url": "https://czyprzyjedzie.eu/api/open-data/getGTFSRealtime/jaroslaw/pksjaroslaw",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": "MIT",
+    "url": "https://spdx.org/licenses/MIT",
+    "display": true,
+    "commercial": true,
+    "attribution": "PKS-Jarosław"
+  },
+  "licence_decision": {
+    "by": "known-licence",
+    "evidence": [
+      {
+        "field": "licence",
+        "quote": "https://spdx.org/licenses/MIT"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-14T14:09:58.692Z"
+  },
+  "provenance": [
+    "transitous:pl/PKS-Jarosław"
+  ]
+}
