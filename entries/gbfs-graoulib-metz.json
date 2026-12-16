@@ -1,0 +1,55 @@
+{
+  "id": "gbfs-graoulib-metz",
+  "domain": "bikeshare.stations",
+  "name": "GraouLib' — Metz",
+  "provider": "GraouLib'",
+  "licence": {
+    "id": "ODbL-1.0",
+    "url": "https://spdx.org/licenses/ODbL-1.0.html",
+    "display": true,
+    "commercial": true,
+    "attribution": "Fifteen"
+  },
+  "licence_decision": {
+    "by": "known-licence",
+    "evidence": [
+      {
+        "field": "licence",
+        "quote": "https://spdx.org/licenses/ODbL-1.0.html"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-16T18:22:53.336Z"
+  },
+  "provenance": [
+    "gbfs-systems:graoulib_metz"
+  ],
+  "coverage": {
+    "bbox": [
+      49.0602,
+      6.1294,
+      49.1514,
+      6.2436
+    ],
+    "countries": [
+      "FR"
+    ]
+  },
+  "access": {
+    "url": "https://gbfs.graoulib.fifteen.eu/gbfs/3.0/metz/en/station_status.json",
+    "related": {
+      "station_information": "https://gbfs.graoulib.fifteen.eu/gbfs/3.0/metz/en/station_information.json",
+      "system_information": "https://gbfs.graoulib.fifteen.eu/gbfs/3.0/metz/en/system_information.json",
+      "gbfs": "https://gbfs.graoulib.fifteen.eu/gbfs/3.0/metz/en/gbfs.json"
+    },
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 60
+  },
+  "format": "gbfs.station-status",
+  "gbfs": {
+    "system_id": "graoulib_metz",
+    "version": "3.0"
+  }
+}

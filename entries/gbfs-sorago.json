@@ -1,0 +1,55 @@
+{
+  "id": "gbfs-sorago",
+  "domain": "bikeshare.stations",
+  "name": "SoraGo — Japan",
+  "provider": "SoraGo",
+  "licence": {
+    "id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "display": true,
+    "commercial": true,
+    "attribution": "株式会社HelioX"
+  },
+  "licence_decision": {
+    "by": "known-licence",
+    "evidence": [
+      {
+        "field": "licence",
+        "quote": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-16T18:22:53.352Z"
+  },
+  "provenance": [
+    "gbfs-systems:sorago"
+  ],
+  "coverage": {
+    "bbox": [
+      35.2044,
+      138.7387,
+      35.5914,
+      139.5694
+    ],
+    "countries": [
+      "JP"
+    ]
+  },
+  "access": {
+    "url": "https://api.sorago.jp/gbfs/station_status.json",
+    "related": {
+      "station_information": "https://api.sorago.jp/gbfs/station_information.json",
+      "system_information": "https://api.sorago.jp/gbfs/system_information.json",
+      "gbfs": "https://api.sorago.jp/gbfs/gbfs.json"
+    },
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 60
+  },
+  "format": "gbfs.station-status",
+  "gbfs": {
+    "system_id": "sorago",
+    "version": "2.3"
+  }
+}
