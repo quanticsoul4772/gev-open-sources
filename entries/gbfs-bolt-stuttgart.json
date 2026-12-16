@@ -32,22 +32,22 @@
     "version": "3.0"
   },
   "licence": {
-    "id": "CC0-1.0",
-    "url": null,
-    "display": true,
-    "commercial": true,
+    "id": null,
+    "url": "https://bolt.eu/en/legal/security-gbfs-license/?category=micromobility",
+    "display": false,
+    "commercial": null,
     "attribution": "Bolt Technology OÜ"
   },
   "licence_decision": {
-    "by": "gbfs-v3-default",
+    "by": "none",
     "evidence": [
       {
-        "field": "version",
-        "quote": "GBFS 3.0: no license_id/license_url, default CC0-1.0"
+        "field": "reason",
+        "quote": "confidence below 0.9"
       }
     ],
     "terms_sha256": null,
-    "at": "2026-10-14T15:21:57.691Z"
+    "at": "2026-12-16T08:38:04.452Z"
   },
   "provenance": [
     "gbfs-systems:bolt_stuttgart"
