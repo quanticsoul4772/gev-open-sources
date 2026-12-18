@@ -1,0 +1,46 @@
+{
+  "id": "mdb-3763",
+  "domain": "transit.vehicles",
+  "name": "TPL Calabria - BusOne",
+  "provider": "TPL Calabria - BusOne",
+  "coverage": {
+    "bbox": [
+      37.919024,
+      15.634806,
+      40.21284,
+      17.129746
+    ],
+    "countries": [
+      "IT"
+    ]
+  },
+  "access": {
+    "url": "https://proxy.busone.app/calabria/gtfs-rt/vehicle-positions.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": "https://proxy.busone.app/calabria/readme",
+    "display": false,
+    "commercial": null,
+    "attribution": "TPL Calabria - BusOne"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no CLAUDE_CODE_OAUTH_TOKEN"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-18T06:29:54.445Z"
+  },
+  "provenance": [
+    "mobilitydatabase:mdb-3763"
+  ]
+}

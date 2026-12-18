@@ -1,0 +1,46 @@
+{
+  "id": "mdb-3754",
+  "domain": "transit.vehicles",
+  "name": "ATV Verona - BusOne",
+  "provider": "ATV Verona - BusOne",
+  "coverage": {
+    "bbox": [
+      45.017197,
+      10.660099,
+      45.892029,
+      11.493365
+    ],
+    "countries": [
+      "IT"
+    ]
+  },
+  "access": {
+    "url": "https://proxy.busone.app/atv/gtfs-rt/vehicle-positions.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": "https://proxy.busone.app/atv/readme",
+    "display": false,
+    "commercial": null,
+    "attribution": "ATV Verona - BusOne"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no CLAUDE_CODE_OAUTH_TOKEN"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-18T06:29:54.431Z"
+  },
+  "provenance": [
+    "mobilitydatabase:mdb-3754"
+  ]
+}

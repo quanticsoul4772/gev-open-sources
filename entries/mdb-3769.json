@@ -1,0 +1,46 @@
+{
+  "id": "mdb-3769",
+  "domain": "transit.vehicles",
+  "name": "CO.S.MO. Sicilia - BusOne",
+  "provider": "CO.S.MO. Sicilia - BusOne",
+  "coverage": {
+    "bbox": [
+      36.683398,
+      13.36735,
+      38.1834,
+      15.5561
+    ],
+    "countries": [
+      "IT"
+    ]
+  },
+  "access": {
+    "url": "https://proxy.busone.app/cosmo/gtfs-rt/vehicle-positions.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": "https://proxy.busone.app/cosmo/readme",
+    "display": false,
+    "commercial": null,
+    "attribution": "CO.S.MO. Sicilia - BusOne"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no CLAUDE_CODE_OAUTH_TOKEN"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-18T06:29:54.445Z"
+  },
+  "provenance": [
+    "mobilitydatabase:mdb-3769"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "mdb-3778",
+  "domain": "transit.vehicles",
+  "name": "ATAF Foggia - BusOne",
+  "provider": "ATAF Foggia - BusOne",
+  "coverage": {
+    "bbox": [
+      41.336167,
+      15.4285,
+      41.658333,
+      15.710167
+    ],
+    "countries": [
+      "IT"
+    ]
+  },
+  "access": {
+    "url": "https://proxy.busone.app/foggia/gtfs-rt/vehicle-positions.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": "https://proxy.busone.app/foggia/readme",
+    "display": false,
+    "commercial": null,
+    "attribution": "ATAF Foggia - BusOne"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no CLAUDE_CODE_OAUTH_TOKEN"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-18T06:29:54.446Z"
+  },
+  "provenance": [
+    "mobilitydatabase:mdb-3778"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "mdb-3781",
+  "domain": "transit.vehicles",
+  "name": "ATM Messina - BusOne",
+  "provider": "ATM Messina - BusOne",
+  "coverage": {
+    "bbox": [
+      38.06129999217317,
+      15.430970551506789,
+      38.299799991539125,
+      15.651610456404143
+    ],
+    "countries": [
+      "IT"
+    ]
+  },
+  "access": {
+    "url": "https://proxy.busone.app/messina/gtfs-rt/vehicle-positions.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": "https://proxy.busone.app/messina/readme",
+    "display": false,
+    "commercial": null,
+    "attribution": "ATM Messina - BusOne"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no CLAUDE_CODE_OAUTH_TOKEN"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-18T06:29:54.446Z"
+  },
+  "provenance": [
+    "mobilitydatabase:mdb-3781"
+  ]
+}

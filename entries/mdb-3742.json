@@ -1,0 +1,46 @@
+{
+  "id": "mdb-3742",
+  "domain": "transit.vehicles",
+  "name": "ANM - BusOne",
+  "provider": "ANM - BusOne",
+  "coverage": {
+    "bbox": [
+      40.7607976588519,
+      14.1228713923268,
+      40.9515550355397,
+      14.4310439311181
+    ],
+    "countries": [
+      "IT"
+    ]
+  },
+  "access": {
+    "url": "https://proxy.busone.app/anm/gtfs-rt/vehicle-positions.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": "https://proxy.busone.app/anm/readme",
+    "display": false,
+    "commercial": null,
+    "attribution": "ANM - BusOne"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no CLAUDE_CODE_OAUTH_TOKEN"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-18T06:29:54.431Z"
+  },
+  "provenance": [
+    "mobilitydatabase:mdb-3742"
+  ]
+}

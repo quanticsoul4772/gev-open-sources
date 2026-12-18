@@ -1,0 +1,46 @@
+{
+  "id": "mdb-3739",
+  "domain": "transit.vehicles",
+  "name": "AMTS Catania - BusOne",
+  "provider": "AMTS Catania - BusOne",
+  "coverage": {
+    "bbox": [
+      37.36567345,
+      15.01528736,
+      37.59544691,
+      15.15979742
+    ],
+    "countries": [
+      "IT"
+    ]
+  },
+  "access": {
+    "url": "https://proxy.busone.app/amts/gtfs-rt/vehicle-positions.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": "https://proxy.busone.app/amts/readme",
+    "display": false,
+    "commercial": null,
+    "attribution": "AMTS Catania - BusOne"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no CLAUDE_CODE_OAUTH_TOKEN"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-18T06:29:54.430Z"
+  },
+  "provenance": [
+    "mobilitydatabase:mdb-3739"
+  ]
+}

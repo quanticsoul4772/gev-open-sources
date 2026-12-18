@@ -1,0 +1,46 @@
+{
+  "id": "mdb-3751",
+  "domain": "transit.vehicles",
+  "name": "ASF Autolinee - BusOne",
+  "provider": "ASF Autolinee - BusOne",
+  "coverage": {
+    "bbox": [
+      45.578278,
+      8.913987,
+      46.32007,
+      9.87402
+    ],
+    "countries": [
+      "IT"
+    ]
+  },
+  "access": {
+    "url": "https://proxy.busone.app/asf/gtfs-rt/vehicle-positions.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": "https://proxy.busone.app/asf/readme",
+    "display": false,
+    "commercial": null,
+    "attribution": "ASF Autolinee - BusOne"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no CLAUDE_CODE_OAUTH_TOKEN"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-18T06:29:54.431Z"
+  },
+  "provenance": [
+    "mobilitydatabase:mdb-3751"
+  ]
+}
