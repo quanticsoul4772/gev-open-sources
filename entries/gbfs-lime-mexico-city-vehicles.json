@@ -1,0 +1,59 @@
+{
+  "id": "gbfs-lime-mexico-city-vehicles",
+  "domain": "sharedmobility.vehicles",
+  "name": "Lime Mexico City — Mexico City",
+  "provider": "Lime Mexico City",
+  "licence": {
+    "id": null,
+    "url": "https://www.li.me/gbfs-terms",
+    "display": false,
+    "commercial": null,
+    "attribution": "Lime Mexico City"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "HTTP 403"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-18T00:38:16.622Z"
+  },
+  "provenance": [
+    "gbfs-systems:lime_mexico_city"
+  ],
+  "coverage": {
+    "bbox": [
+      19.3816,
+      -99.2147,
+      19.4727,
+      -99.1243
+    ],
+    "countries": [
+      "MX"
+    ]
+  },
+  "access": {
+    "url": "https://data.lime.bike/api/partners/v2/gbfs/mexico_city/free_bike_status",
+    "related": {
+      "vehicle_types": "https://data.lime.bike/api/partners/v2/gbfs/mexico_city/vehicle_types",
+      "system_information": "https://data.lime.bike/api/partners/v2/gbfs/mexico_city/system_information",
+      "gbfs": "https://data.lime.bike/api/partners/v2/gbfs/mexico_city/gbfs.json"
+    },
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 60
+  },
+  "format": "gbfs.vehicle-status",
+  "gbfs": {
+    "system_id": "lime_mexico_city",
+    "version": "2.2",
+    "form_factors": [
+      "bicycle",
+      "scooter_standing"
+    ]
+  }
+}
