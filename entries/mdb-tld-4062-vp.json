@@ -34,11 +34,11 @@
     "evidence": [
       {
         "field": "reason",
-        "quote": "terms page has no readable text"
+        "quote": "HTTP 404"
       }
     ],
     "terms_sha256": null,
-    "at": "2026-12-19T00:37:56.510Z"
+    "at": "2026-12-19T12:24:16.543Z"
   },
   "provenance": [
     "mobilitydatabase:tld-4062-vp",
