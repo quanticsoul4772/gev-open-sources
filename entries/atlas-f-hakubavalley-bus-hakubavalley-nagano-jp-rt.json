@@ -1,0 +1,47 @@
+{
+  "id": "atlas-f-hakubavalley-bus-hakubavalley-nagano-jp-rt",
+  "domain": "transit.vehicles",
+  "name": "HAKUBAVALLEY Shuttlebus - Trip Updates + Vehicle Positions + Alerts",
+  "provider": "HAKUBAVALLEY事務局",
+  "coverage": {
+    "bbox": [
+      36.6435,
+      137.817,
+      36.7522,
+      137.8815
+    ],
+    "countries": [
+      "JP"
+    ]
+  },
+  "access": {
+    "url": "https://realtime.gtfs.info/hvshuttle/vehicle.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": "CC-BY-4.0",
+    "url": "https://spdx.org/licenses/CC-BY-4.0",
+    "display": true,
+    "commercial": true,
+    "attribution": "HAKUBAVALLEY事務局"
+  },
+  "licence_decision": {
+    "by": "known-licence",
+    "evidence": [
+      {
+        "field": "licence",
+        "quote": "https://spdx.org/licenses/CC-BY-4.0"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-19T00:37:56.502Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-hakubavalley~bus~hakubavalley~nagano~jp~rt",
+    "licence-borrowed:atlas:f-hakubavalley~bus~hakubavalley~nagano~jp"
+  ]
+}

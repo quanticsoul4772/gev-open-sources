@@ -1,0 +1,46 @@
+{
+  "id": "transportgouv-84354",
+  "domain": "transit.vehicles",
+  "name": "CDG Express - données non définitives",
+  "provider": "Hello Paris Services",
+  "coverage": {
+    "bbox": [
+      48.8779,
+      2.4064,
+      48.9179,
+      2.4464
+    ],
+    "countries": [
+      "FR"
+    ]
+  },
+  "access": {
+    "url": "https://proxy.transport.data.gouv.fr/resource/cdg-express-gtfs-rt-vehicle-position",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "Hello Paris Services"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-19T00:37:56.513Z"
+  },
+  "provenance": [
+    "transport.data.gouv.fr:6b1ad1478484bd8ab106716f/84354"
+  ]
+}
