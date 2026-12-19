@@ -1,0 +1,47 @@
+{
+  "id": "atlas-f-barrie-rt",
+  "domain": "transit.vehicles",
+  "name": "Barrie Transit",
+  "provider": "Barrie Transit",
+  "coverage": {
+    "bbox": [
+      44.3135,
+      -79.7362,
+      44.4355,
+      -79.6303
+    ],
+    "countries": [
+      "CA"
+    ]
+  },
+  "access": {
+    "url": "https://www.myridebarrie.ca/gtfs/GTFS_VehiclePositions.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "Barrie Transit"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-19T18:23:15.036Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-barrie~rt",
+    "via:http://www.myridebarrie.ca/gtfs/GTFS_VehiclePositions.pb"
+  ]
+}
