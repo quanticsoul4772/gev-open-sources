@@ -1,0 +1,47 @@
+{
+  "id": "mdb-tdg-12617",
+  "domain": "transit.vehicles",
+  "name": "Navettes saisonnières Valmobus",
+  "provider": "Zenbus",
+  "coverage": {
+    "bbox": [
+      45.4381,
+      6.4217,
+      45.5226,
+      6.5216
+    ],
+    "countries": [
+      "FR"
+    ]
+  },
+  "access": {
+    "url": "https://zenbus.net/gtfs/rt/poll.proto?dataset=valmorel",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": "ODbL-1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1.0/",
+    "display": true,
+    "commercial": true,
+    "attribution": "Zenbus"
+  },
+  "licence_decision": {
+    "by": "known-licence",
+    "evidence": [
+      {
+        "field": "licence",
+        "quote": "https://opendatacommons.org/licenses/odbl/1.0/"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-20T12:25:12.089Z"
+  },
+  "provenance": [
+    "mobilitydatabase:tdg-12617",
+    "via:https://www.data.gouv.fr/api/1/datasets/r/136b953f-2b70-4c01-85ef-eb71169d0656"
+  ]
+}

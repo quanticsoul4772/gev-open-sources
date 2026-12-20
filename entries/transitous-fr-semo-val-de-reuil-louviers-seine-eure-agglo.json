@@ -1,0 +1,46 @@
+{
+  "id": "transitous-fr-semo-val-de-reuil-louviers-seine-eure-agglo",
+  "domain": "transit.vehicles",
+  "name": "semo-val-de-reuil-louviers-seine-eure-agglo",
+  "provider": "semo-val-de-reuil-louviers-seine-eure-agglo",
+  "coverage": {
+    "bbox": [
+      49.1889,
+      1.137,
+      49.2945,
+      1.2436
+    ],
+    "countries": [
+      "FR"
+    ]
+  },
+  "access": {
+    "url": "https://proxy.transport.data.gouv.fr/resource/seine-eure-semo-gtfs-rt-vehicle-position",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": "etalab-2.0",
+    "url": "https://spdx.org/licenses/etalab-2.0",
+    "display": true,
+    "commercial": true,
+    "attribution": "semo-val-de-reuil-louviers-seine-eure-agglo"
+  },
+  "licence_decision": {
+    "by": "known-licence",
+    "evidence": [
+      {
+        "field": "licence",
+        "quote": "https://spdx.org/licenses/etalab-2.0"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-20T12:25:12.094Z"
+  },
+  "provenance": [
+    "transitous:fr/semo-val-de-reuil-louviers-seine-eure-agglo"
+  ]
+}
