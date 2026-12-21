@@ -4,22 +4,22 @@
   "name": "BikeKIA — Žilina",
   "provider": "BikeKIA",
   "licence": {
-    "id": "CC0-1.0",
+    "id": null,
     "url": null,
-    "display": true,
-    "commercial": true,
+    "display": false,
+    "commercial": null,
     "attribution": "ARRIVA Slovakia a.s. Sturova 72 949 44 Nitra"
   },
   "licence_decision": {
-    "by": "known-licence",
+    "by": "none",
     "evidence": [
       {
-        "field": "licence",
-        "quote": "CC0-1.0"
+        "field": "reason",
+        "quote": "system_information unavailable"
       }
     ],
     "terms_sha256": null,
-    "at": "2026-10-17T00:58:45.912Z"
+    "at": "2026-12-21T12:28:06.075Z"
   },
   "provenance": [
     "gbfs-systems:nextbike_ak"
