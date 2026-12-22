@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-jhm-md-us-rt",
+  "domain": "transit.vehicles",
+  "name": "Johns Hopkins University Campus Shuttle",
+  "provider": "Johns Hopkins University Campus Shuttle",
+  "coverage": {
+    "bbox": [
+      39.3135,
+      -76.6621,
+      39.3691,
+      -76.598
+    ],
+    "countries": [
+      "US"
+    ]
+  },
+  "access": {
+    "url": "https://api.us.sparelabs.com/v1/fixedRoute/public/dc015728-a0d6-401a-b20d-e13e57516a1b/gtfs-rt/vehicle-positions.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "Johns Hopkins University Campus Shuttle"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-22T00:39:11.585Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-jhm~md~us~rt"
+  ]
+}

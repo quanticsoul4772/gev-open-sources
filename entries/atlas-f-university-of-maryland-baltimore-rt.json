@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-university-of-maryland-baltimore-rt",
+  "domain": "transit.vehicles",
+  "name": "University of Maryland, Baltimore",
+  "provider": "University of Maryland, Baltimore",
+  "coverage": {
+    "bbox": [
+      39.2533,
+      -76.6497,
+      39.3107,
+      -76.6045
+    ],
+    "countries": [
+      "US"
+    ]
+  },
+  "access": {
+    "url": "https://api.us2.sparelabs.com/v1/fixedRoute/public/a51fa5e9-f930-4e63-ba9d-e5594b7da1fc/gtfs-rt/vehicle-positions.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "University of Maryland, Baltimore"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-22T00:39:11.591Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-university~of~maryland~baltimore~rt"
+  ]
+}
