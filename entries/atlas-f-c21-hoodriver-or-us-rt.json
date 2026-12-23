@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-c21-hoodriver-or-us-rt",
+  "domain": "transit.vehicles",
+  "name": "Columbia Area Transit",
+  "provider": "Columbia Area Transit",
+  "coverage": {
+    "bbox": [
+      45.5325,
+      -122.0884,
+      45.7318,
+      -121.5157
+    ],
+    "countries": [
+      "US"
+    ]
+  },
+  "access": {
+    "url": "https://api.us.sparelabs.com/v1/fixedRoute/public/da948d1b-09f7-4e4b-a658-cb06b000ddac/gtfs-rt/vehicle-positions.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "Columbia Area Transit"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-23T00:39:13.244Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-c21-hoodriver~or~us~rt"
+  ]
+}
