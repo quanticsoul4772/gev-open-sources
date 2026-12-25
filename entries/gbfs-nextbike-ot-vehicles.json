@@ -1,0 +1,58 @@
+{
+  "id": "gbfs-nextbike-ot-vehicles",
+  "domain": "sharedmobility.vehicles",
+  "name": "nextbike Otrokovice — Otrokovice",
+  "provider": "nextbike Otrokovice",
+  "licence": {
+    "id": "CC0-1.0",
+    "url": null,
+    "display": true,
+    "commercial": true,
+    "attribution": "nextbike Czech Republic, Libusina 526/101, 779 00 Olomouc"
+  },
+  "licence_decision": {
+    "by": "known-licence",
+    "evidence": [
+      {
+        "field": "licence",
+        "quote": "CC0-1.0"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-25T12:27:26.981Z"
+  },
+  "provenance": [
+    "gbfs-systems:nextbike_ot"
+  ],
+  "coverage": {
+    "bbox": [
+      49.154,
+      17.4934,
+      49.2239,
+      17.5455
+    ],
+    "countries": [
+      "CZ"
+    ]
+  },
+  "access": {
+    "url": "https://gbfs.nextbike.net/maps/gbfs/v2/nextbike_ot/en/free_bike_status.json",
+    "related": {
+      "vehicle_types": "https://gbfs.nextbike.net/maps/gbfs/v2/nextbike_ot/en/vehicle_types.json",
+      "system_information": "https://gbfs.nextbike.net/maps/gbfs/v2/nextbike_ot/en/system_information.json",
+      "gbfs": "https://gbfs.nextbike.net/maps/gbfs/v2/nextbike_ot/gbfs.json"
+    },
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 60
+  },
+  "format": "gbfs.vehicle-status",
+  "gbfs": {
+    "system_id": "nextbike_ot",
+    "version": "2.3",
+    "form_factors": [
+      "bicycle"
+    ]
+  }
+}
