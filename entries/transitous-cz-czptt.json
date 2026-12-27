@@ -23,24 +23,25 @@
   },
   "format": "gtfs-rt.vehicle-positions",
   "licence": {
-    "id": null,
-    "url": null,
-    "display": false,
-    "commercial": null,
+    "id": "CC0-1.0",
+    "url": "https://spdx.org/licenses/CC0-1.0",
+    "display": true,
+    "commercial": true,
     "attribution": "CZPTT"
   },
   "licence_decision": {
-    "by": "none",
+    "by": "known-licence",
     "evidence": [
       {
-        "field": "reason",
-        "quote": "no licence published"
+        "field": "licence",
+        "quote": "https://spdx.org/licenses/CC0-1.0"
       }
     ],
     "terms_sha256": null,
-    "at": "2026-10-14T17:12:54.258Z"
+    "at": "2026-12-27T06:28:41.449Z"
   },
   "provenance": [
-    "transitous:cz/CZPTT"
+    "transitous:cz/CZPTT",
+    "licence-atlas:f-czptt~cz~rt"
   ]
 }

@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-northern-indiana-commuter-transportation-district-rt",
+  "domain": "transit.vehicles",
+  "name": "Northern Indiana Commuter Transportation District",
+  "provider": "Northern Indiana Commuter Transportation District",
+  "coverage": {
+    "bbox": [
+      41.5414,
+      -87.5385,
+      41.7095,
+      -86.3361
+    ],
+    "countries": [
+      "US"
+    ]
+  },
+  "access": {
+    "url": "https://s3.amazonaws.com/etatransit.gtfs/southshore.etaspot.net/position_updates.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "Northern Indiana Commuter Transportation District"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-27T06:28:41.435Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-northern~indiana~commuter~transportation~district~rt"
+  ]
+}

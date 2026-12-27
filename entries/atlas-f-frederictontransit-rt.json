@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-frederictontransit-rt",
+  "domain": "transit.vehicles",
+  "name": "Fredericton Transit",
+  "provider": "Fredericton Transit",
+  "coverage": {
+    "bbox": [
+      45.9618,
+      -66.6506,
+      46.002,
+      -66.6105
+    ],
+    "countries": [
+      "CA"
+    ]
+  },
+  "access": {
+    "url": "https://fredericton.tmix.se/gtfs-realtime-fredericton/vehiclepositions.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "Fredericton Transit"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-27T06:28:41.433Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-frederictontransit~rt"
+  ]
+}

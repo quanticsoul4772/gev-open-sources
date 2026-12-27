@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-rioonibus-br-rt",
+  "domain": "transit.vehicles",
+  "name": "Internorte",
+  "provider": "Internorte",
+  "coverage": {
+    "bbox": [
+      -23.0275,
+      -43.7181,
+      -22.8014,
+      -43.1622
+    ],
+    "countries": [
+      "BR"
+    ]
+  },
+  "access": {
+    "url": "https://dados.mobilidade.rio/gtfs/realtime/onibus/vehicle-positions",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": "CC-BY-4.0",
+    "url": "https://spdx.org/licenses/CC-BY-4.0",
+    "display": true,
+    "commercial": true,
+    "attribution": "Internorte"
+  },
+  "licence_decision": {
+    "by": "known-licence",
+    "evidence": [
+      {
+        "field": "licence",
+        "quote": "https://spdx.org/licenses/CC-BY-4.0"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-27T06:28:41.435Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-rioonibus~br~rt"
+  ]
+}

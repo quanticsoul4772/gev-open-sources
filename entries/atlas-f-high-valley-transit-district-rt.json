@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-high-valley-transit-district-rt",
+  "domain": "transit.vehicles",
+  "name": "High Valley Transit",
+  "provider": "High Valley Transit",
+  "coverage": {
+    "bbox": [
+      40.6255,
+      -111.6643,
+      40.7755,
+      -111.4758
+    ],
+    "countries": [
+      "US"
+    ]
+  },
+  "access": {
+    "url": "https://s3.amazonaws.com/etatransit.gtfs/highvalleytransit.etaspot.net/position_updates.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "High Valley Transit"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-27T06:28:41.433Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-high~valley~transit~district~rt"
+  ]
+}

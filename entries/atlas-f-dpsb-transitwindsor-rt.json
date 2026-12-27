@@ -1,0 +1,47 @@
+{
+  "id": "atlas-f-dpsb-transitwindsor-rt",
+  "domain": "transit.vehicles",
+  "name": "Transit Windsor",
+  "provider": "Transit Windsor",
+  "coverage": {
+    "bbox": [
+      42.2663,
+      -82.9895,
+      42.3068,
+      -82.948
+    ],
+    "countries": [
+      "CA"
+    ]
+  },
+  "access": {
+    "url": "https://windsor.mapstrat.com/current/gtfrealtime_VehiclePositions.bin",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": "http://www.citywindsor.ca/opendata/Documents/OpenDataTermsofUse.pdf",
+    "display": false,
+    "commercial": null,
+    "attribution": "Contains information licensed under the Open Government Licence – The Corporation of the City of\nWindsor."
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "borrowed licence is not a known licence"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-27T06:28:41.431Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-dpsb-transitwindsor~rt",
+    "licence-borrowed:atlas:f-dpsb-transitwindsor"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "atlas-f-u2e-idsjmk-rt",
+  "domain": "transit.vehicles",
+  "name": "Integrovaného Dopravního Systému Jihomoravského Kraje",
+  "provider": "Integrovaného Dopravního Systému Jihomoravského Kraje",
+  "coverage": {
+    "bbox": [
+      48.7357,
+      15.9946,
+      49.5784,
+      17.4364
+    ],
+    "countries": [
+      "CZ"
+    ]
+  },
+  "access": {
+    "url": "https://kordis-jmk.cz/gtfs/gtfsReal.dat",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": "CC-BY-4.0",
+    "url": "https://spdx.org/licenses/CC-BY-4.0",
+    "display": true,
+    "commercial": true,
+    "attribution": "Integrovaného Dopravního Systému Jihomoravského Kraje"
+  },
+  "licence_decision": {
+    "by": "known-licence",
+    "evidence": [
+      {
+        "field": "licence",
+        "quote": "https://spdx.org/licenses/CC-BY-4.0"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-27T06:28:41.436Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-u2e-idsjmk~rt",
+    "licence-borrowed:atlas:f-u2e-idsjmk"
+  ]
+}
