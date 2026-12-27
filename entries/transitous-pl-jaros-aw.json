@@ -1,0 +1,46 @@
+{
+  "id": "transitous-pl-jaros-aw",
+  "domain": "transit.vehicles",
+  "name": "Jarosław",
+  "provider": "Jarosław",
+  "coverage": {
+    "bbox": [
+      49.9912,
+      22.6579,
+      50.0395,
+      22.7122
+    ],
+    "countries": [
+      "PL"
+    ]
+  },
+  "access": {
+    "url": "https://a1.rozkladnik0.workers.dev/gtfs-rt/jr_urban.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": "CC-BY-4.0",
+    "url": "https://spdx.org/licenses/CC-BY-4.0",
+    "display": true,
+    "commercial": true,
+    "attribution": "Jarosław"
+  },
+  "licence_decision": {
+    "by": "known-licence",
+    "evidence": [
+      {
+        "field": "licence",
+        "quote": "https://spdx.org/licenses/CC-BY-4.0"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-27T18:23:14.472Z"
+  },
+  "provenance": [
+    "transitous:pl/Jarosław"
+  ]
+}
