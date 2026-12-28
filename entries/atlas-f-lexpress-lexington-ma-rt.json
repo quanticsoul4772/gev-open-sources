@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-lexpress-lexington-ma-rt",
+  "domain": "transit.vehicles",
+  "name": "Lexpress",
+  "provider": "Lexpress",
+  "coverage": {
+    "bbox": [
+      42.4282,
+      -71.2482,
+      42.4685,
+      -71.2079
+    ],
+    "countries": [
+      "US"
+    ]
+  },
+  "access": {
+    "url": "https://passio3.com/lexpress/passioTransit/gtfs/realtime/vehiclePositions",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "Lexpress"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-28T12:28:50.653Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-lexpress~lexington~ma~rt"
+  ]
+}

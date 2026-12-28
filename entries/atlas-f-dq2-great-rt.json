@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-dq2-great-rt",
+  "domain": "transit.vehicles",
+  "name": "Greenville Area Transit",
+  "provider": "Greenville Area Transit",
+  "coverage": {
+    "bbox": [
+      35.5865,
+      -77.4016,
+      35.6332,
+      -77.3521
+    ],
+    "countries": [
+      "US"
+    ]
+  },
+  "access": {
+    "url": "https://s3.amazonaws.com/etatransit.gtfs/great.etaspot.net/position_updates.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "Greenville Area Transit"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-28T12:28:50.649Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-dq2-great~rt"
+  ]
+}

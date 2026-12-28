@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-grande-prairie-ab-ca-rt",
+  "domain": "transit.vehicles",
+  "name": "Grande Prairie Transit",
+  "provider": "Grande Prairie Transit",
+  "coverage": {
+    "bbox": [
+      55.1234,
+      -118.8578,
+      55.1907,
+      -118.7573
+    ],
+    "countries": [
+      "CA"
+    ]
+  },
+  "access": {
+    "url": "https://gpt.mapstrat.com/current/gtfrealtime_VehiclePositions.bin",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "Grande Prairie Transit"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-28T12:28:50.651Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-grande~prairie~ab~ca~rt"
+  ]
+}

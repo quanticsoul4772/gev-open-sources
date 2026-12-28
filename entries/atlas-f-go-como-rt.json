@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-go-como-rt",
+  "domain": "transit.vehicles",
+  "name": "City of Columbia",
+  "provider": "City of Columbia",
+  "coverage": {
+    "bbox": [
+      38.9045,
+      -92.3925,
+      39.0101,
+      -92.2619
+    ],
+    "countries": [
+      "US"
+    ]
+  },
+  "access": {
+    "url": "https://s3.amazonaws.com/etatransit.gtfs/gocomotransit.etaspot.net/position_updates.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "City of Columbia"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-28T12:28:50.651Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-go~como~rt"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-hubup-saint-hyacinthe-rt",
+  "domain": "transit.vehicles",
+  "name": "Ville de Saint-Hyacinthe",
+  "provider": "Ville de Saint-Hyacinthe",
+  "coverage": {
+    "bbox": [
+      45.6017,
+      -73.0184,
+      45.6694,
+      -72.9254
+    ],
+    "countries": [
+      "CA"
+    ]
+  },
+  "access": {
+    "url": "https://zenbus.net/gtfs/rt/poll.proto?file=vp&dataset=saint-hyacinthe",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "Ville de Saint-Hyacinthe"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-28T12:28:50.652Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-hubup~saint~hyacinthe~rt"
+  ]
+}

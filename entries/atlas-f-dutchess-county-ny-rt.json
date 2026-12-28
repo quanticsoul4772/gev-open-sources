@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-dutchess-county-ny-rt",
+  "domain": "transit.vehicles",
+  "name": "Dutchess County",
+  "provider": "Dutchess County",
+  "coverage": {
+    "bbox": [
+      41.4823,
+      -73.9951,
+      41.9933,
+      -73.5729
+    ],
+    "countries": [
+      "US"
+    ]
+  },
+  "access": {
+    "url": "https://s3.amazonaws.com/etatransit.gtfs/dutchesscounty.etaspot.net/position_updates.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "Dutchess County"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-28T12:28:50.650Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-dutchess~county~ny~rt"
+  ]
+}

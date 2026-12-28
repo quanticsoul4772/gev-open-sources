@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-lawrence-berkeley-national-lab-rt",
+  "domain": "transit.vehicles",
+  "name": "Lawrence Berkeley National Laboratory",
+  "provider": "Lawrence Berkeley National Laboratory",
+  "coverage": {
+    "bbox": [
+      37.8328,
+      -122.3228,
+      37.8987,
+      -122.2185
+    ],
+    "countries": [
+      "US"
+    ]
+  },
+  "access": {
+    "url": "https://lbnl.tripshot.com/v1/gtfs/realtime/vehiclePosition",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "Lawrence Berkeley National Laboratory"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-28T12:28:50.652Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-lawrence~berkeley~national~lab~rt"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-dpc4-oshkosh-wi-us-rt",
+  "domain": "transit.vehicles",
+  "name": "GO Transit",
+  "provider": "GO Transit",
+  "coverage": {
+    "bbox": [
+      43.9618,
+      -88.6158,
+      44.0789,
+      -88.5175
+    ],
+    "countries": [
+      "US"
+    ]
+  },
+  "access": {
+    "url": "https://oshkoshgotransit.tripshot.com/v1/gtfs/realtime/vehiclePosition",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "GO Transit"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-28T12:28:50.649Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-dpc4-oshkosh~wi~us~rt"
+  ]
+}

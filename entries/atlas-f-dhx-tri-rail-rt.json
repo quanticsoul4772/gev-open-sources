@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-dhx-tri-rail-rt",
+  "domain": "transit.vehicles",
+  "name": "South Florida Regional Transportation Authority",
+  "provider": "South Florida Regional Transportation Authority",
+  "coverage": {
+    "bbox": [
+      25.8242,
+      -80.2796,
+      26.773,
+      -80.0483
+    ],
+    "countries": [
+      "US"
+    ]
+  },
+  "access": {
+    "url": "https://s3.amazonaws.com/etatransit.gtfs/trirailpublic.etaspot.net/position_updates.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "South Florida Regional Transportation Authority"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-28T12:28:50.648Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-dhx-tri~rail~rt"
+  ]
+}

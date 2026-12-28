@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-richland-county-transit-rt",
+  "domain": "transit.vehicles",
+  "name": "Richland County Transit",
+  "provider": "Richland County Transit",
+  "coverage": {
+    "bbox": [
+      40.7365,
+      -82.6127,
+      40.8086,
+      -82.4944
+    ],
+    "countries": [
+      "US"
+    ]
+  },
+  "access": {
+    "url": "https://s3.amazonaws.com/etatransit.gtfs/rctpublic.etaspot.net/position_updates.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "Richland County Transit"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-28T12:28:50.654Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-richland~county~transit~rt"
+  ]
+}

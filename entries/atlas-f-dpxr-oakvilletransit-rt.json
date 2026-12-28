@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-dpxr-oakvilletransit-rt",
+  "domain": "transit.vehicles",
+  "name": "Oakville Transit",
+  "provider": "Oakville Transit",
+  "coverage": {
+    "bbox": [
+      43.3609,
+      -79.8326,
+      43.5382,
+      -79.6127
+    ],
+    "countries": [
+      "CA"
+    ]
+  },
+  "access": {
+    "url": "https://busfinder.oakvilletransit.ca/gtfsrt/vehicles",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "Oakville Transit"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-28T12:28:50.649Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-dpxr-oakvilletransit~rt"
+  ]
+}

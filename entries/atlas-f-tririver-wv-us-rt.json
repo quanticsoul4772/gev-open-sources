@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-tririver-wv-us-rt",
+  "domain": "transit.vehicles",
+  "name": "Tri River Transit",
+  "provider": "Tri River Transit",
+  "coverage": {
+    "bbox": [
+      37.8403,
+      -82.1849,
+      38.0989,
+      -82.0255
+    ],
+    "countries": [
+      "US"
+    ]
+  },
+  "access": {
+    "url": "https://passio3.com/tririver/passioTransit/gtfs/realtime/vehiclePositions",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "Tri River Transit"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-28T12:28:50.655Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-tririver~wv~us~rt"
+  ]
+}

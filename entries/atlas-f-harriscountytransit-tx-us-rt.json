@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-harriscountytransit-tx-us-rt",
+  "domain": "transit.vehicles",
+  "name": "Harris County Transit",
+  "provider": "Harris County Transit",
+  "coverage": {
+    "bbox": [
+      29.7602,
+      -95.1451,
+      29.8002,
+      -95.1051
+    ],
+    "countries": [
+      "US"
+    ]
+  },
+  "access": {
+    "url": "https://passio3.com/harrisco/passioTransit/gtfs/realtime/vehiclePositions",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "Harris County Transit"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-28T12:28:50.651Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-harriscountytransit~tx~us~rt"
+  ]
+}

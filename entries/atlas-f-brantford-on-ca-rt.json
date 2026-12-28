@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-brantford-on-ca-rt",
+  "domain": "transit.vehicles",
+  "name": "Brantford Transit",
+  "provider": "Brantford Transit",
+  "coverage": {
+    "bbox": [
+      43.101,
+      -80.3259,
+      43.2025,
+      -80.1894
+    ],
+    "countries": [
+      "CA"
+    ]
+  },
+  "access": {
+    "url": "https://bt.mapstrat.com/current/gtfrealtime_VehiclePositions.bin",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "Brantford Transit"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-28T12:28:50.646Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-brantford~on~ca~rt"
+  ]
+}
