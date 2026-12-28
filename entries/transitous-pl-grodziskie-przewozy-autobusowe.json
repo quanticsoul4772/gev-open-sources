@@ -1,0 +1,46 @@
+{
+  "id": "transitous-pl-grodziskie-przewozy-autobusowe",
+  "domain": "transit.vehicles",
+  "name": "Grodziskie-Przewozy-Autobusowe",
+  "provider": "Grodziskie-Przewozy-Autobusowe",
+  "coverage": {
+    "bbox": [
+      51.9499,
+      20.4272,
+      52.2186,
+      20.8247
+    ],
+    "countries": [
+      "PL"
+    ]
+  },
+  "access": {
+    "url": "https://api.odt.org.pl/feed/rt/18/trip_update/",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "Grodziskie-Przewozy-Autobusowe"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-28T00:43:03.001Z"
+  },
+  "provenance": [
+    "transitous:pl/Grodziskie-Przewozy-Autobusowe"
+  ]
+}
