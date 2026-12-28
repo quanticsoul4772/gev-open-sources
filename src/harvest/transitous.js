@@ -20,6 +20,28 @@ export const TRANSITOUS_ZIP_URL =
 export const regionCountry = (region) =>
   /^[a-z]{2}(-|$)/.test(region) && !region.startsWith('eu') ? region.slice(0, 2).toUpperCase() : null;
 
+/** Whether a value is a plain JSON object: null, arrays and strings are not. */
+const isPlainObject = (v) => typeof v === 'object' && v !== null && !Array.isArray(v);
+
+/**
+ * A region document, or the reason it can't be read: a file that isn't valid
+ * JSON, isn't an object, or whose `sources` isn't an array of objects, is
+ * skipped as a whole. A missing `sources` is fine.
+ * @returns {{doc: object} | {reason: string}}
+ */
+export function readFeedFile(text) {
+  let doc;
+  try {
+    doc = JSON.parse(text);
+  } catch (error) {
+    return { reason: error.message };
+  }
+  if (!isPlainObject(doc)) return { reason: 'not a JSON object' };
+  if (doc.sources !== undefined && !Array.isArray(doc.sources)) return { reason: 'sources is not an array' };
+  if ((doc.sources || []).some((s) => !isPlainObject(s))) return { reason: 'sources holds something that is not an object' };
+  return { doc };
+}
+
 /**
  * Keyless GTFS-RT and GBFS sources from region documents.
  * @param {Array<{region: string, doc: object}>} docs parsed feeds/*.json
@@ -77,13 +99,22 @@ export async function harvestTransitous(options) {
   const res = await fetchCapped(TRANSITOUS_ZIP_URL, { maxBytes: 64 * 2 ** 20, timeoutMs: 120_000, fetchImpl });
   if (res.status !== 200) throw new Error(`Transitous: HTTP ${res.status}`);
   const files = readZipEntries(res.body, (name) => /^[^/]+\/feeds\/[^/]+\.json$/.test(name));
-  const docs = [...files].map(([name, bytes]) => ({
-    region: name.split('/').at(-1).replace(/\.json$/, ''),
-    doc: JSON.parse(new TextDecoder().decode(bytes)),
-  }));
+  const docs = [];
+  let skipped = 0;
+  for (const [name, bytes] of files) {
+    const file = name.split('/').at(-1);
+    const { doc, reason } = readFeedFile(new TextDecoder().decode(bytes));
+    if (!doc) {
+      skipped += 1;
+      // One line per bad file: a JSON.parse error can quote the file, newlines included.
+      console.warn(`harvest: transitous feeds/${file} skipped: ${reason}`.replace(/\s+/g, ' ').trim());
+      continue;
+    }
+    docs.push({ region: file.replace(/\.json$/, ''), doc });
+  }
   const { rt, gbfs } = transitousSources(docs);
   const rtEntries = await resolveTransitCandidates(rt, options);
   // GBFS: the stations and vehicles outputs each system still lacks (shared with systems.csv).
   const gbfsEntries = await resolveGbfsSystems(gbfs, { ...options, anyRedirect: true });
-  return { candidates: rt.length + gbfs.length, entries: [...rtEntries, ...gbfsEntries] };
+  return { candidates: rt.length + gbfs.length, entries: [...rtEntries, ...gbfsEntries], skipped };
 }
