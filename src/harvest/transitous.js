@@ -12,6 +12,7 @@ import { slugId } from '../util/ids.js';
 import { readZipEntries } from '../util/zip.js';
 import { catalogueLicenceUrl, resolveTransitCandidates } from './catalogue.js';
 import { resolveGbfsSystems } from './gbfs.js';
+import { isPlainObject, warnSkipped } from './source.js';
 
 export const TRANSITOUS_ZIP_URL =
   'https://codeload.github.com/public-transport/transitous/zip/refs/heads/main';
@@ -19,9 +20,6 @@ export const TRANSITOUS_ZIP_URL =
 /** ISO country of a Transitous region file name: `us-ca` → US; `eu` → none. */
 export const regionCountry = (region) =>
   /^[a-z]{2}(-|$)/.test(region) && !region.startsWith('eu') ? region.slice(0, 2).toUpperCase() : null;
-
-/** Whether a value is a plain JSON object: null, arrays and strings are not. */
-const isPlainObject = (v) => typeof v === 'object' && v !== null && !Array.isArray(v);
 
 /**
  * A region document, or the reason it can't be read: a file that isn't valid
@@ -92,13 +90,21 @@ export function transitousSources(docs) {
 /**
  * @param {{knownIds: Set<string>, knownUrls: Set<string>, knownOutputs: Set<string>, rejects: object,
  *   now: number, fetchImpl?: typeof fetch, vehicleBudget?: number, gbfsPhase?: {leftMs: number},
- *   checkPhase?: {leftMs: number}}} options
+ *   checkPhase?: {leftMs: number}}} options An archive that can't be read gives nothing
+ *   and leaves the rest of the harvest running.
  */
 export async function harvestTransitous(options) {
   const { fetchImpl } = options;
-  const res = await fetchCapped(TRANSITOUS_ZIP_URL, { maxBytes: 64 * 2 ** 20, timeoutMs: 120_000, fetchImpl });
-  if (res.status !== 200) throw new Error(`Transitous: HTTP ${res.status}`);
-  const files = readZipEntries(res.body, (name) => /^[^/]+\/feeds\/[^/]+\.json$/.test(name));
+  let files;
+  try {
+    const res = await fetchCapped(TRANSITOUS_ZIP_URL, { maxBytes: 64 * 2 ** 20, timeoutMs: 120_000, fetchImpl });
+    if (res.status !== 200) throw new Error(`HTTP ${res.status}`);
+    files = readZipEntries(res.body, (name) => /^[^/]+\/feeds\/[^/]+\.json$/.test(name));
+    if (files.size === 0) throw new Error('no feeds/*.json file');
+  } catch (error) {
+    warnSkipped('transitous', error.message);
+    return { candidates: 0, entries: [], skipped: 0 };
+  }
   const docs = [];
   let skipped = 0;
   for (const [name, bytes] of files) {
@@ -106,8 +112,7 @@ export async function harvestTransitous(options) {
     const { doc, reason } = readFeedFile(new TextDecoder().decode(bytes));
     if (!doc) {
       skipped += 1;
-      // One line per bad file: a JSON.parse error can quote the file, newlines included.
-      console.warn(`harvest: transitous feeds/${file} skipped: ${reason}`.replace(/\s+/g, ' ').trim());
+      warnSkipped(`transitous feeds/${file}`, reason);
       continue;
     }
     docs.push({ region: file.replace(/\.json$/, ''), doc });

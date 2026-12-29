@@ -3,6 +3,7 @@ import { fetchCapped } from '../util/http.js';
 import { hasCredential } from '../util/secrets.js';
 import { normalizeUrl, slugId } from '../util/ids.js';
 import { namesNotVehicles, plausibleBbox, resolveTransitCandidates } from './catalogue.js';
+import { warnSkipped } from './source.js';
 
 export const MDB_CSV_URL = 'https://files.mobilitydatabase.org/feeds_v2.csv';
 
@@ -102,7 +103,8 @@ export function mobilityDatabaseEntries(rows) {
  * Tagged feeds as entries, and the untagged ones that serve vehicles (about
  * 950 to check on a first run, most of them trip updates or alerts).
  * Untagged feeds already in the directory or among the tagged ones are not
- * fetched.
+ * fetched. A catalog that can't be read gives nothing and leaves the rest of
+ * the harvest running.
  * @param {{knownUrls: Set<string>, rejects: object, now: number, fetchImpl?: typeof fetch,
  *   checkPhase?: {leftMs: number}}} options `rejects` is updated in place
  * @returns {Promise<{entries: object[], checked: object[], untagged: number,
@@ -110,9 +112,17 @@ export function mobilityDatabaseEntries(rows) {
  */
 export async function harvestMobilityDatabase(options) {
   const { knownUrls, fetchImpl } = options;
-  const res = await fetchCapped(MDB_CSV_URL, { maxBytes: 64 * 2 ** 20, timeoutMs: 120_000, fetchImpl });
-  if (res.status !== 200) throw new Error(`Mobility Database CSV: HTTP ${res.status}`);
-  const { entries, untagged, rejected } = mobilityDatabaseEntries(parseCsv(new TextDecoder().decode(res.body)));
+  let rows;
+  try {
+    const res = await fetchCapped(MDB_CSV_URL, { maxBytes: 64 * 2 ** 20, timeoutMs: 120_000, fetchImpl });
+    if (res.status !== 200) throw new Error(`HTTP ${res.status}`);
+    rows = parseCsv(new TextDecoder().decode(res.body));
+    if (!rows.some((r) => 'data_type' in r)) throw new Error('no data_type column');
+  } catch (error) {
+    warnSkipped('mobility database', error.message);
+    return { entries: [], checked: [], untagged: 0, rejected: { keyed: 0, inactive: 0 } };
+  }
+  const { entries, untagged, rejected } = mobilityDatabaseEntries(rows);
   const known = new Set([...knownUrls, ...entries.map((e) => normalizeUrl(e.access.url))]);
   const checked = await resolveTransitCandidates(untagged, { ...options, knownUrls: known });
   return { entries: [...entries, ...checked], checked, untagged: untagged.length, rejected };

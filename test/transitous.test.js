@@ -2,38 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { PbfWriter } from 'pbf';
 import { harvestTransitous, TRANSITOUS_ZIP_URL } from '../src/harvest/transitous.js';
-
-/** A zip archive of stored (uncompressed) files. */
-function zipOf(files) {
-  const locals = [];
-  const centrals = [];
-  let offset = 0;
-  for (const [name, text] of Object.entries(files)) {
-    const nameBytes = Buffer.from(name);
-    const data = Buffer.from(text);
-    const local = Buffer.alloc(30);
-    local.writeUInt32LE(0x04034b50, 0);
-    local.writeUInt32LE(data.length, 18);
-    local.writeUInt32LE(data.length, 22);
-    local.writeUInt16LE(nameBytes.length, 26);
-    const central = Buffer.alloc(46);
-    central.writeUInt32LE(0x02014b50, 0);
-    central.writeUInt32LE(data.length, 20);
-    central.writeUInt32LE(data.length, 24);
-    central.writeUInt16LE(nameBytes.length, 28);
-    central.writeUInt32LE(offset, 42);
-    locals.push(local, nameBytes, data);
-    centrals.push(central, nameBytes);
-    offset += 30 + nameBytes.length + data.length;
-  }
-  const directory = Buffer.concat(centrals);
-  const eocd = Buffer.alloc(22);
-  eocd.writeUInt32LE(0x06054b50, 0);
-  eocd.writeUInt16LE(Object.keys(files).length, 10);
-  eocd.writeUInt32LE(directory.length, 12);
-  eocd.writeUInt32LE(offset, 16);
-  return Buffer.concat([...locals, directory, eocd]);
-}
+import { zipOf } from './fixtures/zip.mjs';
 
 /** GTFS-RT FeedMessage bytes with one vehicle position. */
 function vehicleFeed(lat, lon) {
@@ -118,11 +87,4 @@ test('transitous: when every feed file is bad, each is reported and no entries a
   const { result, warnings } = await harvestFiles(t, { 'fr.json': '<html>', 'de.json': '' });
   assert.deepEqual([result.candidates, result.entries, result.skipped], [0, [], 2]);
   assert.equal(warnings.length, 2);
-});
-
-test('transitous: an archive that cannot be fetched still fails', async () => {
-  await assert.rejects(
-    harvestTransitous({ fetchImpl: async () => new Response('busy', { status: 503 }) }),
-    /Transitous: HTTP 503/,
-  );
 });

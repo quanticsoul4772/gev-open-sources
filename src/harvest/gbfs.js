@@ -6,6 +6,7 @@ import { normalizeUrl, slugId } from '../util/ids.js';
 import { hostOfUrl, runPooled, withinPhase } from '../util/pool.js';
 import { coordinate } from '../adapters/cameras.js';
 import { plausibleBbox, recentlyRejected, replacesBbox, robustBbox, splitStrays, withoutStrays } from './catalogue.js';
+import { warnSkipped } from './source.js';
 
 export const GBFS_SYSTEMS_URL =
   'https://raw.githubusercontent.com/MobilityData/gbfs/master/systems.csv';
@@ -545,13 +546,23 @@ async function listedSystems(label, url, toSystems, { fetchImpl }) {
  * systems.csv, then CityBikes' and Entur's lists: the stations and vehicles
  * entries keyless systems still lack. A listed system whose id or discovery
  * URL (gbfsUrlKey) systems.csv, the directory or an earlier list item
- * already has is left out.
+ * already has is left out. A systems.csv that can't be read gives nothing at
+ * all: CityBikes and Entur list copies of its systems, which without it would
+ * be added under their own ids for good.
  * @param {Parameters<typeof resolveGbfsSystems>[1]} options
  */
 export async function harvestGbfs(options) {
-  const res = await fetchCapped(GBFS_SYSTEMS_URL, { fetchImpl: options.fetchImpl });
-  if (res.status !== 200) throw new Error(`GBFS systems.csv: HTTP ${res.status}`);
-  const systems = keylessSystems(parseCsv(new TextDecoder().decode(res.body))).map((r) => ({
+  let rows;
+  try {
+    const res = await fetchCapped(GBFS_SYSTEMS_URL, { fetchImpl: options.fetchImpl });
+    if (res.status !== 200) throw new Error(`HTTP ${res.status}`);
+    rows = parseCsv(new TextDecoder().decode(res.body));
+    if (!rows.some((r) => 'Auto-Discovery URL' in r)) throw new Error('no Auto-Discovery URL column');
+  } catch (error) {
+    warnSkipped('gbfs systems.csv', error.message);
+    return [];
+  }
+  const systems = keylessSystems(rows).map((r) => ({
     id: slugId('gbfs', r['System ID']),
     vehicleId: slugId('gbfs', `${r['System ID']}-vehicles`),
     name: `${r.Name}${r.Location ? ` — ${r.Location}` : ''}`,

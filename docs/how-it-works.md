@@ -10,8 +10,11 @@ Every six hours a GitHub Actions run (`.github/workflows/directory.yml`):
      feeds are fetched once and added only if they carry vehicle positions;
      failures are retried after a week (`harvest-rejects.json`). Mobility
      Database feeds not tagged as vehicle positions are checked the same way.
-     A Transitous feed file that can't be read (invalid JSON, or the wrong
-     shape) is skipped and reported, and the other files are still read.
+     A source that can't be read (unreachable, or an unusable list), and a
+     single Atlas or Transitous file that can't be read (invalid JSON, or the
+     wrong shape), is skipped and reported in one line; the rest of the
+     harvest still runs. Entries already in the directory stay as they are,
+     and a licence that came from an Atlas file this run didn't read is kept.
    - Bike-share systems from MobilityData's [GBFS systems list](https://github.com/MobilityData/gbfs),
      Transitous and transport.data.gouv.fr: docked stations (`bikeshare.stations`, `gbfs.station-status`)
      and free-floating vehicles (`sharedmobility.vehicles`, `gbfs.vehicle-status`:
