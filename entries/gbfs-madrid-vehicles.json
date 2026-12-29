@@ -1,0 +1,59 @@
+{
+  "id": "gbfs-madrid-vehicles",
+  "domain": "sharedmobility.vehicles",
+  "name": "Cooltra Madrid — Madrid",
+  "provider": "Cooltra Madrid",
+  "licence": {
+    "id": "CC0-1.0",
+    "url": null,
+    "display": true,
+    "commercial": true,
+    "attribution": "Cooltra"
+  },
+  "licence_decision": {
+    "by": "gbfs-v3-default",
+    "evidence": [
+      {
+        "field": "version",
+        "quote": "GBFS 3.0: no license_id/license_url, default CC0-1.0"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-29T12:27:56.552Z"
+  },
+  "provenance": [
+    "gbfs-systems:madrid"
+  ],
+  "coverage": {
+    "bbox": [
+      40.3691,
+      -3.7538,
+      40.5061,
+      -3.5888
+    ],
+    "countries": [
+      "ES"
+    ]
+  },
+  "access": {
+    "url": "https://maas.zeus.cooltra.com/gbfs/madrid/3.0/en/vehicle_status.json",
+    "related": {
+      "vehicle_types": "https://maas.zeus.cooltra.com/gbfs/madrid/3.0/en/vehicle_types.json",
+      "system_information": "https://maas.zeus.cooltra.com/gbfs/madrid/3.0/en/system_information.json",
+      "gbfs": "https://maas.zeus.cooltra.com/gbfs/madrid/3.0/en/gbfs.json"
+    },
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 60
+  },
+  "format": "gbfs.vehicle-status",
+  "gbfs": {
+    "system_id": "madrid",
+    "version": "3.0",
+    "form_factors": [
+      "bicycle",
+      "moped"
+    ]
+  }
+}

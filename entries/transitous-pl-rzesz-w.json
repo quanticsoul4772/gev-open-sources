@@ -1,0 +1,46 @@
+{
+  "id": "transitous-pl-rzesz-w",
+  "domain": "transit.vehicles",
+  "name": "Rzeszów",
+  "provider": "Rzeszów",
+  "coverage": {
+    "bbox": [
+      49.9302,
+      21.8683,
+      50.1154,
+      22.0899
+    ],
+    "countries": [
+      "PL"
+    ]
+  },
+  "access": {
+    "url": "https://kmrzeszow.live/gtfs/rt/gtfsrt.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": "CC-BY-4.0",
+    "url": "https://spdx.org/licenses/CC-BY-4.0",
+    "display": true,
+    "commercial": true,
+    "attribution": "Rzeszów"
+  },
+  "licence_decision": {
+    "by": "known-licence",
+    "evidence": [
+      {
+        "field": "licence",
+        "quote": "https://spdx.org/licenses/CC-BY-4.0"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-29T12:27:56.601Z"
+  },
+  "provenance": [
+    "transitous:pl/Rzeszów"
+  ]
+}
