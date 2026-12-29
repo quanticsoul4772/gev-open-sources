@@ -1,0 +1,46 @@
+{
+  "id": "transitous-pt-unir-amp",
+  "domain": "transit.vehicles",
+  "name": "Unir-AMP",
+  "provider": "Unir-AMP",
+  "coverage": {
+    "bbox": [
+      41.0831,
+      -8.7116,
+      41.2372,
+      -8.2626
+    ],
+    "countries": [
+      "PT"
+    ]
+  },
+  "access": {
+    "url": "https://go.tmlmobilidade.pt/hub/api/v1/53JAZ/vehicles/positions/gtfs.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "Unir-AMP"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-29T00:46:35.434Z"
+  },
+  "provenance": [
+    "transitous:pt/Unir-AMP"
+  ]
+}
