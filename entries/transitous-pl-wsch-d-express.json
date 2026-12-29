@@ -1,0 +1,46 @@
+{
+  "id": "transitous-pl-wsch-d-express",
+  "domain": "transit.vehicles",
+  "name": "Wschód-Express",
+  "provider": "Wschód-Express",
+  "coverage": {
+    "bbox": [
+      52.9376,
+      22.6596,
+      53.3621,
+      23.3526
+    ],
+    "countries": [
+      "PL"
+    ]
+  },
+  "access": {
+    "url": "https://czyprzyjedzie.eu/api/open-data/getGTFSRealtime/bialystok/wschodexpress",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": "MIT",
+    "url": "https://spdx.org/licenses/MIT",
+    "display": true,
+    "commercial": true,
+    "attribution": "Wschód-Express"
+  },
+  "licence_decision": {
+    "by": "known-licence",
+    "evidence": [
+      {
+        "field": "licence",
+        "quote": "https://spdx.org/licenses/MIT"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-29T18:25:59.105Z"
+  },
+  "provenance": [
+    "transitous:pl/Wschód-Express"
+  ]
+}

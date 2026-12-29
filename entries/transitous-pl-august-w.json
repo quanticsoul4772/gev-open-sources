@@ -1,0 +1,46 @@
+{
+  "id": "transitous-pl-august-w",
+  "domain": "transit.vehicles",
+  "name": "Augustów",
+  "provider": "Augustów",
+  "coverage": {
+    "bbox": [
+      53.8169,
+      22.9721,
+      53.8569,
+      23.0121
+    ],
+    "countries": [
+      "PL"
+    ]
+  },
+  "access": {
+    "url": "https://liveride.pl/api/opendata/augustow/realtime.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": "CC-BY-4.0",
+    "url": "https://spdx.org/licenses/CC-BY-4.0",
+    "display": true,
+    "commercial": true,
+    "attribution": "Augustów"
+  },
+  "licence_decision": {
+    "by": "known-licence",
+    "evidence": [
+      {
+        "field": "licence",
+        "quote": "https://spdx.org/licenses/CC-BY-4.0"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-29T18:25:59.104Z"
+  },
+  "provenance": [
+    "transitous:pl/Augustów"
+  ]
+}
