@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-santa-fe-trails-rt",
+  "domain": "transit.vehicles",
+  "name": "Santa Fe Trails",
+  "provider": "Santa Fe Trails",
+  "coverage": {
+    "bbox": [
+      35.6147,
+      -106.033,
+      35.7039,
+      -105.9179
+    ],
+    "countries": [
+      "US"
+    ]
+  },
+  "access": {
+    "url": "https://passio3.com/santafenm/passioTransit/gtfs/realtime/vehiclePositions",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "Santa Fe Trails"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-30T00:38:59.855Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-santa~fe~trails~rt"
+  ]
+}

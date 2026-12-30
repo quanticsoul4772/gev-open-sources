@@ -1,0 +1,47 @@
+{
+  "id": "atlas-f-yellowknife-transit-rt",
+  "domain": "transit.vehicles",
+  "name": "Yellowknife Transit",
+  "provider": "Yellowknife Transit",
+  "coverage": {
+    "bbox": [
+      62.4221,
+      -114.4187,
+      62.4888,
+      -114.3267
+    ],
+    "countries": [
+      "CA"
+    ]
+  },
+  "access": {
+    "url": "https://passio3.com/yellowknife/passioTransit/gtfs/realtime/vehiclePositions",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": "https://www.yellowknife.ca/en/doing-business/doing-business-open-data.aspx",
+    "display": false,
+    "commercial": null,
+    "attribution": "Yellowknife Transit"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "borrowed licence is not a known licence"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-30T00:38:59.855Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-yellowknife~transit~rt",
+    "licence-borrowed:atlas:f-yellowknife~transit"
+  ]
+}

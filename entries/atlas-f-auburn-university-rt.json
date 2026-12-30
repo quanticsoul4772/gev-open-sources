@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-auburn-university-rt",
+  "domain": "transit.vehicles",
+  "name": "Tiger Transit",
+  "provider": "Tiger Transit",
+  "coverage": {
+    "bbox": [
+      32.5821,
+      -85.5104,
+      32.6235,
+      -85.4677
+    ],
+    "countries": [
+      "US"
+    ]
+  },
+  "access": {
+    "url": "https://s3.amazonaws.com/etatransit.gtfs/auburn.etaspot.net/position_updates.pb",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "Tiger Transit"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-30T00:38:59.851Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-auburn~university~rt"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-jasper-ab-ca-rt",
+  "domain": "transit.vehicles",
+  "name": "Jasper Transit",
+  "provider": "Jasper Transit",
+  "coverage": {
+    "bbox": [
+      52.8664,
+      -118.0767,
+      52.9064,
+      -118.0367
+    ],
+    "countries": [
+      "CA"
+    ]
+  },
+  "access": {
+    "url": "https://passio3.com/jaspercan/passioTransit/gtfs/realtime/vehiclePositions",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "Jasper Transit"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-30T00:38:59.853Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-jasper~ab~ca~rt"
+  ]
+}
