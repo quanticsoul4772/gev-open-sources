@@ -1,0 +1,46 @@
+{
+  "id": "atlas-f-dpxt-niagaratransit-rt",
+  "domain": "transit.vehicles",
+  "name": "nrtransit.ca",
+  "provider": "nrtransit.ca",
+  "coverage": {
+    "bbox": [
+      42.8929,
+      -79.2947,
+      43.2166,
+      -79.0456
+    ],
+    "countries": [
+      "CA"
+    ]
+  },
+  "access": {
+    "url": "https://gtfs.niagaratransit.ca/vehiclepositions",
+    "redirectHosts": [],
+    "unzip": null,
+    "headers": {},
+    "min_interval_s": 15
+  },
+  "format": "gtfs-rt.vehicle-positions",
+  "licence": {
+    "id": null,
+    "url": null,
+    "display": false,
+    "commercial": null,
+    "attribution": "nrtransit.ca"
+  },
+  "licence_decision": {
+    "by": "none",
+    "evidence": [
+      {
+        "field": "reason",
+        "quote": "no licence published"
+      }
+    ],
+    "terms_sha256": null,
+    "at": "2026-12-31T00:38:46.388Z"
+  },
+  "provenance": [
+    "transitland-atlas:f-dpxt-niagaratransit~rt"
+  ]
+}
