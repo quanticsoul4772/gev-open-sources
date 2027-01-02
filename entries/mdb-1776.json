@@ -16,7 +16,9 @@
   },
   "access": {
     "url": "https://romamobilita.it/sites/default/files/rome_rtgtfs_vehicle_positions_feed.pb",
-    "redirectHosts": [],
+    "redirectHosts": [
+      "validate.perfdrive.com"
+    ],
     "unzip": null,
     "headers": {},
     "min_interval_s": 15
